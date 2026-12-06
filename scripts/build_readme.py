@@ -59,11 +59,13 @@ def build():
             coverage = ", ".join(value for value in (record_type, m["year"]) if value)
             refs.append(f"[`{src}`]({link}) ({coverage}, {cnt} зап.{leaves}{status})")
 
+        district, region = row["district_ri"].strip(), row["modern_region"].strip()
+        geography = f"{district} ({region})" if district and region else district or region or "—"
         entries.append({
             "letter": sort_base[0].upper() if sort_base else "#",
             "sort_key": sort_base,
             "display": display,
-            "district": f"{row['district_ri']} ({row['modern_region']})",
+            "district": geography,
             "refs": "; ".join(refs)
         })
 
