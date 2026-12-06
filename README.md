@@ -39,13 +39,14 @@ odesa-genealogy-index/
 Знайдіть населений пункт за сучасною або історичною назвою. У кожному посиланні вказано архівну справу, тип актів, рік, кількість записів і аркуші, якщо вони відомі. Відкрийте справу в архівному репозиторії та шукайте прізвище в CSV з розшифровкою.
 
 <!-- AUTO_INDEX_START -->
-Швидкий перехід / Quick jump: [А](#а) · [Б](#б) · [В](#в) · [Г](#г) · [Д](#д) · [З](#з) · [К](#к) · [М](#м) · [Н](#н) · [П](#п) · [Р](#р) · [С](#с) · [Т](#т) · [У](#у) · [Щ](#щ)
+Швидкий перехід / Quick jump: [А](#а) · [Б](#б) · [В](#в) · [Г](#г) · [Д](#д) · [З](#з) · [К](#к) · [Л](#л) · [М](#м) · [Н](#н) · [О](#о) · [П](#п) · [Р](#р) · [С](#с) · [Т](#т) · [У](#у) · [Щ](#щ)
 
 ### А
 
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
 | **Александровка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 10 зап., лл. 44–45) |
+| **Анатольевка** | — | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 36 зап., лл. 61–63 об., 64 об.–65, прив’язка потребує перевірки) |
 | **Андреевка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 15 зап., лл. 51 об.–72 об., прив’язка потребує перевірки) |
 | **Анетова** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 46) |
 | **Анетовка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 35 зап., лл. 45 об.–49 об., прив’язка потребує перевірки) |
@@ -56,8 +57,10 @@ odesa-genealogy-index/
 
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
+| **Беляевка** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 94 зап., лл. 10–19) |
 | **Березовка** | Odesa | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 34 зап., лл. 83–86 об., прив’язка потребує перевірки) |
 | **Богдановка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 60 об., прив’язка потребує перевірки) |
+| **Богдановка?** | — | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 5 зап., лл. 64, прив’язка потребує перевірки) |
 | **Бондаренко** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 32 об., прив’язка потребує перевірки) |
 | **с. Білоусівка** *(іст. с. Белоусовка)* | Yelisavetgrad / Voznesensk (Mykolaiv Oblast) | [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 31 зап., лл. 1 об.–4 об.) |
 
@@ -66,6 +69,7 @@ odesa-genealogy-index/
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
 | **Васводское (?)** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1919, 1920, 5 зап., лл. 56 об., прив’язка потребує перевірки) |
+| **Великодолинское** *(іст. Гросс-Либенталь)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 32 зап., лл. 38, 39–40 об., 41 об.–43, 44) |
 | **с-ще Веселинове** *(іст. м. Веселиново)* | Yelisavetgrad / Voznesensk (Mykolaiv Oblast) | [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 16 зап., лл. 14–15 об.) |
 | **Владимировка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 19 зап., лл. 32–43 об., прив’язка потребує перевірки) |
 | **Вознесенск** | Voznesensk | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 51) |
@@ -75,6 +79,7 @@ odesa-genealogy-index/
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
 | **Ганинка (?)** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 48, прив’язка потребує перевірки) |
+| **Граденицы** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 59 зап., лл. 1 об.–7) |
 | **Григорьевка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 53 об., прив’язка потребує перевірки) |
 
 ### Д
@@ -84,6 +89,7 @@ odesa-genealogy-index/
 | **Дальник** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 39 зап., лл. 94 об.–98, прив’язка потребує перевірки) |
 | **Димитровка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 15 зап., лл. 39–44 об., прив’язка потребує перевірки) |
 | **Дмитриевка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 42 об., прив’язка потребує перевірки) |
+| **Доброалександровка** *(іст. Александергильф)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 7 зап., лл. 35 об., 38 об., 44) |
 | **Дружелюбовка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 33 об.) |
 
 ### З
@@ -91,24 +97,35 @@ odesa-genealogy-index/
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
 | **Зеленый Дубинок (?)** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 41, прив’язка потребує перевірки) |
+| **Зульц** | — | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 5 зап., лл. 89, прив’язка потребує перевірки) |
 
 ### К
 
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
+| **Калаглия** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 162 зап., лл. 45 об.–61, 89 об.) |
 | **Каменка** *(іст. Мангейм)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 20 зап., лл. 78 об.–98 об., прив’язка потребує перевірки) |
 | **Капитанка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 10 зап., лл. 35 об.–36, прив’язка потребує перевірки) |
 | **Катериновка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 10 зап., лл. 61–77 об., прив’язка потребує перевірки) |
 | **Кемпера (?)** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 34, прив’язка потребує перевірки) |
 | **с-ще Костянтинівка** *(іст. м. Константиновка)* | Yelisavetgrad / Voznesensk (Mykolaiv Oblast) | [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 178 зап., лл. 79 об.–97); [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 11 зап., лл. 1–2) |
 
+### Л
+
+| Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
+| :--- | :--- | :--- |
+| **Любополь** | Odesa | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 21 зап., лл. 7–8, 9–9 об.) |
+
 ### М
 
 | Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
 | :--- | :--- | :--- |
-| **Мангеймовка** | Odesa | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 2 зап., лл. 79, прив’язка потребує перевірки) |
+| **Малодолинское** *(іст. Клейн-Либенталь)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 59 зап., лл. 35 об.–38 об., 39 об.–41, 43–43 об., 44 об.–45) |
+| **Мангеймовка** | Odesa | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 2 зап., лл. 79, прив’язка потребує перевірки); [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 5 зап., лл. 1, прив’язка потребує перевірки) |
+| **Марьяновка** *(іст. Мариенталь)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 2 зап., лл. 39 об.) |
 | **Марьяновка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 41 об.) |
 | **с. Мар’янівка** *(іст. с. Марьяновка)* | Yelisavetgrad / Voznesensk (Mykolaiv Oblast) | [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 1 зап., лл. 45); [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 1 зап., лл. 45) |
+| **Маяки** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 138 зап., лл. 65–79) |
 | **Михайловка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 64 зап., лл. 2–61 об., прив’язка потребує перевірки) |
 | **с. Михайлівка** *(іст. с. Михайловка)* | Yelisavetgrad / Voznesensk (Mykolaiv Oblast) | [`UA-DAOO-R8085-0006-0001`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0001) (смерті, 1920, 5 зап., лл. 12 об.–12 об.) |
 
@@ -122,8 +139,16 @@ odesa-genealogy-index/
 | **Ново-Ивановка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1918, 1919, 1920, 20 зап., лл. 56–73, прив’язка потребує перевірки) |
 | **Ново-Красное** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 183 зап., лл. 50–78 об., прив’язка потребує перевірки) |
 | **Ново-Павловка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 37, прив’язка потребує перевірки) |
+| **Новоградковка** *(іст. Нейбург)* | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 1 зап., лл. 35) |
 | **Новоселовка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 36 об., прив’язка потребує перевірки) |
 | **Новослободка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 5 зап., лл. 43, прив’язка потребує перевірки) |
+
+### О
+
+| Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |
+| :--- | :--- | :--- |
+| **Овидиополь** | Odesa (Odesa Oblast) | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 159 зап., лл. 19 об.–35) |
+| **Очаков** | — | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 14 зап., лл. 90–91) |
 
 ### П
 
@@ -138,6 +163,7 @@ odesa-genealogy-index/
 | :--- | :--- | :--- |
 | **Радекова (?)** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 1 зап., лл. 43 об., прив’язка потребує перевірки) |
 | **Раштадт** | Voznesensk | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 109 зап., лл. 21–31 об., прив’язка потребує перевірки) |
+| **Роково?** | — | [`UA-DAOO-R8085-0006-0003`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0003) (смерті, 1920, 5 зап., лл. 8 об., прив’язка потребує перевірки) |
 | **Рыбалка** | — | [`UA-DAOO-R8085-0006-0002`](https://github.com/opengenealogyforgenerations-art/ua-daoo-r8085-0006/tree/main/records/r8085_06_0002) (смерті, 1920, 10 зап., лл. 54 об.–55, прив’язка потребує перевірки) |
 
 ### С

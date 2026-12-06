@@ -33,7 +33,7 @@ UA-OD-ODES-USATOVO,Усатово,,,Usatovo,suburb / hamlet / village,Kherson,Od
 UA-OD-ODES-FOMYNA-BALKA,Фомина Балка,,,Fomyna-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
 UA-OD-ODES-KHOLODNAYA-BALKA,Холодная Балка,,,Kholodnaya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
 UA-OD-ODES-LYUSTDORF,Люстдорф,Черноморка,Черноморка,Lyustdorf,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-OVYDYOPOL,Овидиополь,зашт. г.,зашт. г.,Ovydyopol,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
+UA-OD-ODES-OVYDYOPOL,Овидиополь,,,Ovydyopol,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
 UA-OD-ODES-AVHUSTOVKA,Августовка,,,Avhustovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
 UA-OD-ODES-ADAMOVKA,Адамовка,,,Adamovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
 UA-OD-ODES-ADZHYASKA,Аджиаска,Рыбаковка,Рыбаковка,Adzhyaska,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
@@ -601,3 +601,9 @@ UA-R8085-6-2-SERBULOVKA,Сербуловка,,Сербуловка / м. Сер�
 UA-R8085-6-2-SOLONNOE,Солонное,,м. Солонное / с. Солонное,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
 UA-R8085-6-2-TIMOFEEVKA,Тимофеевка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
 UA-R8085-6-2-ULYANOVKA,Ульяновка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
+UA-R8085-6-3-LIUBOPOL,Любополь,,,,village,,Odesa,,,,Антоно-Кодинцевская волость за актами справи Р-8085/6/3.
+UA-R8085-6-3-ANATOLYEVKA,Анатольевка,,,,,,,,,,Історична назва за справою Р-8085/6/3. Сучасна географічна прив’язка потребує перевірки.
+UA-R8085-6-3-OCHAKIV,Очаков,,,,town,,,,,,Історична назва за справою Р-8085/6/3.
+UA-R8085-6-3-SULZ,Зульц,,,,village,,,,,,Згадано в серії актів Ландауської волості. Сучасна географічна прив’язка потребує перевірки.
+UA-R8085-6-3-ROKOVO,Роково?,,,,village,,,,,,"Попереднє читання назви у справі Р-8085/6/3, арк. 8 зв."
+UA-R8085-6-3-BOGDANOVKA,Богдановка?,,,,village,,,,,,"Попереднє читання назви у справі Р-8085/6/3, арк. 64."
