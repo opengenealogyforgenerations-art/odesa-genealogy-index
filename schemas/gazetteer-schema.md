@@ -47,4 +47,5 @@ Cross-reference tables linking `place_id` from `settlements.csv` to archival rep
 - `year`: Year(s) covered.
 - `as_written`: Exact verbatim spelling in the source document.
 - `frames`, `leaves`, `records_count`: Source citation metrics.
-- `repo_link`: Relative link to the target repository/record.
+- `repo_link`: Absolute GitHub URL to the transcription in its archival repository.
+- `verification_status`: `verified` for confirmed matches or `needs_review` for provisional matches.

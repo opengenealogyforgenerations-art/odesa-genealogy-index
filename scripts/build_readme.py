@@ -1,7 +1,7 @@
+import csv
 import re
 from pathlib import Path
 from collections import defaultdict
-import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 SETTLEMENTS_CSV = ROOT / "data" / "gazetteer" / "settlements.csv"
@@ -10,6 +10,14 @@ README_PATH = ROOT / "README.md"
 
 START_MARKER = "<!-- AUTO_INDEX_START -->"
 END_MARKER = "<!-- AUTO_INDEX_END -->"
+
+RECORD_TYPES = {
+    "birth": "народження",
+    "marriage": "шлюби",
+    "death": "смерті",
+    "metric": "метричні записи",
+    "confession_list": "сповідні розписи",
+}
 
 UKR_ALPHABET = "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ"
 
@@ -20,25 +28,23 @@ def clean_sort_key(text: str) -> str:
 
 
 def build():
-    settl = pd.read_csv(SETTLEMENTS_CSV)
-    mention_frames = [pd.read_csv(p) for p in sorted(MENTIONS_DIR.glob("*.csv"))]
-    mentions = pd.concat(mention_frames, ignore_index=True) if mention_frames else pd.DataFrame()
+    with SETTLEMENTS_CSV.open(encoding="utf-8-sig", newline="") as stream:
+        settlements = list(csv.DictReader(stream))
 
     mentions_by_place = defaultdict(list)
-    if not mentions.empty:
-        for _, m in mentions.iterrows():
-            mentions_by_place[str(m["place_id"])].append(m)
+    for path in sorted(MENTIONS_DIR.glob("*.csv")):
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            for mention in csv.DictReader(stream):
+                mentions_by_place[mention["place_id"]].append(mention)
 
-    # Index all settlements that either have mentions OR are listed in gazetteer
-    # Here we build the active index of mentioned places first, plus full gazetteer summary
     entries = []
-    for _, row in settl.iterrows():
+    for row in settlements:
         pid = str(row["place_id"])
         m_list = mentions_by_place.get(pid, [])
         if not m_list:
             continue
-        name_uk = str(row["name_uk"]).strip() if pd.notna(row["name_uk"]) and str(row["name_uk"]).strip() else ""
-        name_hist = str(row["name_historical"]).strip()
+        name_uk = row["name_uk"].strip()
+        name_hist = row["name_historical"].strip()
         display = f"**{name_uk}** *(іст. {name_hist})*" if name_uk and name_uk != name_hist else f"**{name_hist}**"
         sort_base = clean_sort_key(name_uk or name_hist)
 
@@ -47,8 +53,11 @@ def build():
             src = m["source_id"]
             link = m["repo_link"]
             cnt = m["records_count"]
-            leaves = f", лл. {m['leaves']}" if pd.notna(m["leaves"]) and str(m["leaves"]).strip() else ""
-            refs.append(f"[`{src}`]({link}) ({cnt} зап.{leaves})")
+            leaves = f", лл. {m['leaves']}" if m["leaves"].strip() else ""
+            status = ", прив’язка потребує перевірки" if m.get("verification_status") == "needs_review" else ""
+            record_type = RECORD_TYPES.get(m["record_type"], m["record_type"])
+            coverage = ", ".join(value for value in (record_type, m["year"]) if value)
+            refs.append(f"[`{src}`]({link}) ({coverage}, {cnt} зап.{leaves}{status})")
 
         entries.append({
             "letter": sort_base[0].upper() if sort_base else "#",
