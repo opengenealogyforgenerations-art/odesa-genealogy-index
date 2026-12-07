@@ -20,6 +20,7 @@ RECORD_TYPES = {
 }
 
 UKR_ALPHABET = "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ"
+UNCERTAIN_READING = re.compile(r"\?|\[illegible\]|чтение предварительное", re.IGNORECASE)
 
 
 def clean_sort_key(text: str) -> str:
@@ -38,6 +39,7 @@ def build():
                 mentions_by_place[mention["place_id"]].append(mention)
 
     entries = []
+    uncertain_entries = []
     for row in settlements:
         pid = str(row["place_id"])
         m_list = mentions_by_place.get(pid, [])
@@ -57,8 +59,14 @@ def build():
             status = ", прив’язка потребує перевірки" if m.get("verification_status") == "needs_review" else ""
             record_type = RECORD_TYPES.get(m["record_type"], m["record_type"])
             coverage = ", ".join(value for value in (record_type, m["year"]) if value)
-            refs.append(f"[`{src}`]({link}) ({coverage}, {cnt} зап.{leaves}{status})")
+            reference = f"[`{src}`]({link}) ({coverage}, {cnt} зап.{leaves}{status})"
+            if any(UNCERTAIN_READING.search(value) for value in (display, m["as_written"], m["leaves"])):
+                uncertain_entries.append((sort_base, display, m["as_written"], reference))
+            else:
+                refs.append(reference)
 
+        if not refs:
+            continue
         district, region = row["district_ri"].strip(), row["modern_region"].strip()
         geography = f"{district} ({region})" if district and region else district or region or "—"
         entries.append({
@@ -86,6 +94,18 @@ def build():
         lines.append("| :--- | :--- | :--- |")
         for item in by_letter[ch]:
             lines.append(f"| {item['display']} | {item['district']} | {item['refs']} |")
+        lines.append("")
+    if uncertain_entries:
+        lines.extend([
+            "### Непевні читання",
+            "",
+            "Тут наведено згадки з позначками непевного читання назви, адреси або номера аркуша.",
+            "",
+            "| Локація | Написання в джерелі | Згадки у справах |",
+            "| :--- | :--- | :--- |",
+        ])
+        for _, display, as_written, reference in sorted(uncertain_entries):
+            lines.append(f"| {display} | {as_written} | {reference} |")
         lines.append("")
     lines.append(END_MARKER)
 
