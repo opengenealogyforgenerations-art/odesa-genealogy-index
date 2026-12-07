@@ -5,6 +5,7 @@ from collections import defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
 SETTLEMENTS_CSV = ROOT / "data" / "gazetteer" / "settlements.csv"
+DISTRICTS_CSV = ROOT / "data" / "gazetteer" / "districts.csv"
 MENTIONS_DIR = ROOT / "data" / "mentions"
 README_PATH = ROOT / "README.md"
 
@@ -20,6 +21,11 @@ RECORD_TYPES = {
 }
 
 UKR_ALPHABET = "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ"
+ADMIN_TYPES = {"volost", "uyezd", "повіт"}
+LOCALITY_TYPES = {"locality", "village", "township", "town", "city", "colony", "suburb", "hamlet", "posad",
+                  "село", "місто", "хутір"}
+ADDITIONAL_DISTRICTS = {"Voznesensk": "Вознесенський повіт", "Pervomaisk": "Первомайський повіт",
+                        "Kobeliaky": "Кобеляцький повіт", "Yelisavetgrad / Voznesensk": "Вознесенський повіт"}
 UNCERTAIN_READING = re.compile(r"\?|\[illegible\]|чтение предварительное", re.IGNORECASE)
 
 
@@ -28,96 +34,109 @@ def clean_sort_key(text: str) -> str:
     return s.lower()
 
 
+def format_leaves(leaves: str) -> str:
+    parts = []
+    for span in leaves.split(","):
+        span = span.strip()
+        start, separator, end = span.partition("–")
+        if span:
+            parts.append(start.strip() if separator and start.strip() == end.strip() else span)
+    if not parts:
+        return ""
+    label = "л." if len(parts) == 1 and "–" not in parts[0] else "лл."
+    return f", {label} {', '.join(parts)}"
+
+
 def build():
     with SETTLEMENTS_CSV.open(encoding="utf-8-sig", newline="") as stream:
-        settlements = list(csv.DictReader(stream))
+        settlements = {row["place_id"]: row for row in csv.DictReader(stream)}
+
+    with DISTRICTS_CSV.open(encoding="utf-8-sig", newline="") as stream:
+        district_names = {row["district_en"]: row["district_historical"] for row in csv.DictReader(stream)}
+    district_names.update(ADDITIONAL_DISTRICTS)
 
     mentions_by_place = defaultdict(list)
     for path in sorted(MENTIONS_DIR.glob("*.csv")):
         with path.open(encoding="utf-8-sig", newline="") as stream:
             for mention in csv.DictReader(stream):
-                mentions_by_place[mention["place_id"]].append(mention)
+                place_id = mention["place_id"]
+                if place_id not in settlements:
+                    raise ValueError(f"{path}: unknown place_id {place_id}")
+                mentions_by_place[place_id].append(mention)
 
-    entries = []
-    uncertain_entries = []
-    for row in settlements:
-        pid = str(row["place_id"])
-        m_list = mentions_by_place.get(pid, [])
-        if not m_list:
+    by_letter = defaultdict(list)
+    administrative = []
+    uncertain = []
+    for place_id, mentions in mentions_by_place.items():
+        row = settlements[place_id]
+        kind = row["settlement_type"].strip()
+        locality_kinds = re.sub(r"\([^)]*\)", "", kind).lower().split("/")
+        if kind not in ADMIN_TYPES and not any(value.strip() in LOCALITY_TYPES for value in locality_kinds):
             continue
         name_uk = row["name_uk"].strip()
         name_hist = row["name_historical"].strip()
-        display = f"**{name_uk}** *(іст. {name_hist})*" if name_uk and name_uk != name_hist else f"**{name_hist}**"
-        sort_base = clean_sort_key(name_uk or name_hist)
-
+        display = f"**{name_uk}** (іст. {name_hist})" if name_uk and name_hist else f"**{name_uk or name_hist}**"
+        sort_key = clean_sort_key(name_uk or name_hist)
+        district = row["district_ri"].strip()
+        geography = ", ".join(dict.fromkeys(filter(None, (
+            row.get("volost_historical", "").strip(), district_names.get(district, district),
+            row["governorate_ri"].strip(), row["modern_region"].strip(),
+        )))) or "—"
         refs = []
-        for m in m_list:
-            src = m["source_id"]
-            link = m["repo_link"]
-            cnt = m["records_count"]
-            leaves = f", лл. {m['leaves']}" if m["leaves"].strip() else ""
-            status = ", прив’язка потребує перевірки" if m.get("verification_status") == "needs_review" else ""
+        for m in mentions:
             record_type = RECORD_TYPES.get(m["record_type"], m["record_type"])
-            coverage = ", ".join(value for value in (record_type, m["year"]) if value)
-            reference = f"[`{src}`]({link}) ({coverage}, {cnt} зап.{leaves}{status})"
-            if any(UNCERTAIN_READING.search(value) for value in (display, m["as_written"], m["leaves"])):
-                uncertain_entries.append((sort_base, display, m["as_written"], reference))
+            coverage = ", ".join(filter(None, (record_type, m["year"])))
+            status = ", прив’язка потребує перевірки" if m["verification_status"] == "needs_review" else ""
+            leaves = format_leaves(m["leaves"])
+            reference = f"[`{m['source_id']}`]({m['repo_link']}) ({coverage}, {m['records_count']} зап.{leaves}{status})"
+            reading = m.get("uncertain_name", "").strip()
+            if reading or UNCERTAIN_READING.search(name_hist):
+                uncertain.append((sort_key, display, reading or name_hist, reference))
             else:
                 refs.append(reference)
-
         if not refs:
             continue
-        district, region = row["district_ri"].strip(), row["modern_region"].strip()
-        geography = f"{district} ({region})" if district and region else district or region or "—"
-        entries.append({
-            "letter": sort_base[0].upper() if sort_base else "#",
-            "sort_key": sort_base,
-            "display": display,
-            "district": geography,
-            "refs": "; ".join(refs)
-        })
+        item = (sort_key, display, geography, "; ".join(refs))
+        if kind in ADMIN_TYPES:
+            administrative.append(item)
+        else:
+            by_letter[sort_key[:1].upper() or "#"].append(item)
 
-    by_letter = defaultdict(list)
-    for e in sorted(entries, key=lambda x: x["sort_key"]):
-        by_letter[e["letter"]].append(e)
+    letters = sorted(by_letter, key=lambda c: (UKR_ALPHABET.find(c) if c in UKR_ALPHABET else 999, c))
+    nav = " · ".join(f"[{ch}](#{ch.lower()})" for ch in letters) or "—"
+    lines = [START_MARKER, f"Швидкий перехід / Quick jump: {nav}", ""]
+    headings = {
+        "locality": "| Населений пункт (суч. / іст.) | Волость / Повіт / Регіон | Згадки у справах (Mentions) |",
+        "admin": "| Адміністративна одиниця | Волость / Повіт / Регіон | Згадки у справах |",
+        "uncertain": "| Локація | Непевне читання назви | Згадки у справах |",
+    }
 
-    letters = sorted(by_letter.keys(), key=lambda c: UKR_ALPHABET.find(c) if c in UKR_ALPHABET else 999)
-    nav = " · ".join(f"[{ch}](#{ch.lower()})" for ch in letters) if letters else "—"
-
-    lines = [
-        START_MARKER,
-        f"Швидкий перехід / Quick jump: {nav}\n",
-    ]
-    for ch in letters:
-        lines.append(f"### {ch}\n")
-        lines.append("| Населений пункт (суч. / іст.) | Повіт / Регіон | Згадки у справах (Mentions) |")
-        lines.append("| :--- | :--- | :--- |")
-        for item in by_letter[ch]:
-            lines.append(f"| {item['display']} | {item['district']} | {item['refs']} |")
+    def add_table(title, heading, entries):
+        lines.extend([f"### {title}", "", headings[heading], "| :--- | :--- | :--- |"])
+        for _, name, context, references in sorted(entries):
+            cells = (value.replace("|", "&#124;") for value in (name, context, references))
+            lines.append("| " + " | ".join(cells) + " |")
         lines.append("")
-    if uncertain_entries:
-        lines.extend([
-            "### Непевні читання",
-            "",
-            "Тут наведено згадки з позначками непевного читання назви, адреси або номера аркуша.",
-            "",
-            "| Локація | Написання в джерелі | Згадки у справах |",
-            "| :--- | :--- | :--- |",
-        ])
-        for _, display, as_written, reference in sorted(uncertain_entries):
-            lines.append(f"| {display} | {as_written} | {reference} |")
-        lines.append("")
+
+    for letter in letters:
+        add_table(letter, "locality", by_letter[letter])
+    if administrative:
+        add_table("Адміністративні одиниці без вказівки поселення (волості та повіти)", "admin", administrative)
+    if uncertain:
+        add_table("Непевні читання", "uncertain", uncertain)
     lines.append(END_MARKER)
 
-    block = "\n".join(lines)
     readme = README_PATH.read_text(encoding="utf-8")
-    new_readme = re.sub(
+    new_readme, replacements = re.subn(
         f"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
-        block,
+        lambda _: "\n".join(lines),
         readme,
         flags=re.DOTALL,
     )
-    README_PATH.write_text(new_readme, encoding="utf-8")
+    if replacements != 1:
+        raise ValueError("README must contain one generated index block")
+    if new_readme != readme:
+        README_PATH.write_text(new_readme, encoding="utf-8")
 
 
 if __name__ == "__main__":

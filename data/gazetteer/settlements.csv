@@ -1,641 +1,635 @@
-﻿place_id,name_historical,name_uk,name_alt,name_en,settlement_type,governorate_ri,district_ri,district_ussr,modern_region,renamed_ussr,notes
-UA-MK-ARBUZYNKA,с. Арбузинка,с-ще Арбузинка,,Arbuzynka,township,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Арбузинська волость Вознесенського пов.
-UA-MK-ARBUZYNKA-VOLOST,Арбузинская волость,Арбузинська волость,,Arbuzynka Volost,volost,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Волость Вознесенського повіту
-UA-MK-PRYBUZHANY,м. Ново-Кантакузенка,с. Прибужани,Кантакузенка,Prybuzhany (Novo-Kantakuzenka),township,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Перейменовано в УРСР на Прибужани
-UA-MK-KOSTYANTYNIVKA,м. Константиновка,с-ще Костянтинівка,,Kostiantynivka,township,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Вознесенський повіт
-UA-MK-POKROVKA-VOLOST,Покровская волость,Покровська волость,,Pokrovka Volost,volost,Kherson,Yelisavetgrad / Voznesensk,Веселинівський р-н,Mykolaiv Oblast,,Покровська волость Вознесенського пов.
-UA-MK-SHCHERBANY,с. Щербанка,с. Щербані,,Shcherbany (Shcherbanka),village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт
-UA-MK-BILOUSIVKA,с. Белоусовка,с. Білоусівка,,Bilousivka (Belousovka),village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт
-UA-MK-VESELYNOVE,м. Веселиново,с-ще Веселинове,,Veselynove,township,Kherson,Yelisavetgrad / Voznesensk,Веселинівський р-н,Mykolaiv Oblast,,Вознесенський повіт
-UA-MK-MYKHAILIVKA,с. Михайловка,с. Михайлівка,,Mykhailivka,village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт
-UA-MK-MARYANIVKA,с. Марьяновка,с. Мар’янівка,,Marianivka,village,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Арбузинська волость Вознесенського пов.
-UA-OD-TROITSKE-BELYAEVKA,с. Троицкое,с. Троїцьке,,Troitske,village,Kherson,Odesa,Біляївський р-н,Odesa Oblast,,Одеський / Вознесенський повіт (потребує уточнення прив’язки у справі)
-UA-OD-ODES-ALEKSANDROVKA,Александровка,,,Aleksandrovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-BOLSHOY-FONTAN,Большой Фонтан,,,Bolshoy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-BURLACHYA-BALKA,Бурлачья Балка,,,Burlachya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-VELYKYY-DALNYK,Великий Дальник,,,Velykyy-Dalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-HNYLYAKOVO,Гниляково,Дачное,Дачное,Hnylyakovo,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-DALNYK,Дальник,1-й и 2-й,1-й и 2-й,Dalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-ZHEVAKHOVA-SLOBODKA,Жевахова Слободка,,,Zhevakhova-Slobodka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-YLYCHYOVKA,Ильичёвка,,,Ylychyovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-KRYVAYA-BALKA,Кривая Балка,,,Kryvaya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-KRYZHANOVKA,Крыжановка,,,Kryzhanovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-KUYALNYK,Куяльник,Большой и Малый,Большой и Малый,Kuyalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-LENPOSYOLOK,Ленпосёлок,,,Lenposyolok,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-LUZANOVKA,Лузановка,,,Luzanovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-MALYY-FONTAN,Малый Фонтан,,,Malyy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-NERUBAYSKOE,Нерубайское,,,Nerubayskoe,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-PERESYP,Пересыпь,,,Peresyp,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-TATARKA,Татарка,Прилиманское,Прилиманское,Tatarka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-SREDNYY-FONTAN,Средний Фонтан,,,Srednyy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-SUKHOY-LYMAN,Сухой Лиман,,,Sukhoy-Lyman,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-USATOVO,Усатово,,,Usatovo,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-FOMYNA-BALKA,Фомина Балка,,,Fomyna-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-KHOLODNAYA-BALKA,Холодная Балка,,,Kholodnaya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-LYUSTDORF,Люстдорф,Черноморка,Черноморка,Lyustdorf,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора)
-UA-OD-ODES-OVYDYOPOL,Овидиополь,,,Ovydyopol,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-AVHUSTOVKA,Августовка,,,Avhustovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ADAMOVKA,Адамовка,,,Adamovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ADZHYASKA,Аджиаска,Рыбаковка,Рыбаковка,Adzhyaska,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-AKATSYYA,Акация,Воронцовка,Воронцовка,Akatsyya,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ALTESTOVO,Алтестово,,,Altestovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ANTONOVO-KODYNTSEVO,Антоново-Кодинцево,Доброслав,Доброслав,Antonovo-Kodyntsevo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BARABOY,Барабой,,,Baraboy,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BELYAEVKA,Беляевка,,,Belyaevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BEREZANKA,Березанка,,,Berezanka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BLAHOEVO,Благоево,Большой Буялык,Большой Буялык,Blahoevo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BOLHARKA,Болгарка,,,Bolharka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-BURDOVKA,Бурдовка,,,Burdovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-VASYLEVKA,Васильевка,,,Vasylevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-VELYKAYA-BALKA,Великая Балка,,,Velykaya-Balka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-VYHODA,Выгода,,,Vyhoda,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-HRADENYTSY,Граденицы,,,Hradenytsy,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-HRYBOVKA,Грибовка,,,Hrybovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-DALNYK-2,Дальник,,,Dalnyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-EREMEEVKA,Еремеевка,,,Eremeevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-YVANOVKA,Ивановка,Малая Барановка,Малая Барановка,Yvanovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-YLYNKA,Ильинка,,,Ylynka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KAHARLYK,Кагарлык,,,Kaharlyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KALAHLYYA,Калаглия,,,Kalahlyya,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KAMENKA,Каменка,,,Kamenka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KAROLYNO-BUHAZ,Каролино-Бугаз,,,Karolyno-Buhaz,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KYSELYOVO,Киселёво,,,Kyselyovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KOVALYOVKA,Ковалёвка,,,Kovalyovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KORDON,Кордон,,,Kordon,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KOSHARY,Кошары,,,Koshary,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KRASNOSYOLKA,Красносёлка,,,Krasnosyolka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KUBANKA,Кубанка,,,Kubanka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-KURYSOVO-POKROVSKOE,Курисово-Покровское,Петровка,Петровка,Kurysovo-Pokrovskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-MALYY-BUYALYK,Малый Буялык,Свердлово,Свердлово,Malyy-Buyalyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-MARYNOVKA,Мариновка,,,Marynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-MAYAKY,Маяки,,,Mayaky,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-MYRNOE,Мирное,,,Myrnoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-NADLYMANSKOE,Надлиманское,,,Nadlymanskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-NYKOLAEVKA,Николаевка,,,Nykolaevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-NOVAYA-DOFYNOVKA,Новая Дофиновка,,,Novaya-Dofynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-NOVOHRADKOVKA,Новоградковка,,,Novohradkovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-NOVOSELOVKA,Новоселовка,,,Novoselovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-OTRADOVO,Отрадово,,,Otradovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-PALYYOVO,Палиёво,,,Palyyovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-PETROVSKOE,Петровское,,,Petrovskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-POKROVKA,Покровка,,,Pokrovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-PROTOPOPOVKA,Протопоповка,,,Protopopovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ROKSOLANY,Роксоланы,,,Roksolany,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-SANZHEYKA,Санжейка,,,Sanzheyka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-SEVERYNOVKA,Севериновка,,,Severynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-STARAYA-DOFYNOVKA,Старая Дофиновка,,,Staraya-Dofynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-SYCHAVKA,Сычавка,,,Sychavka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-TROYTSKOE,Троицкое,,,Troytskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-TUZLY,Тузлы,,,Tuzly,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-SHYROKOE,Широкое,,,Shyrokoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-YASKY,Яски,Яськи,Яськи,Yasky,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки)
-UA-OD-ODES-ALEKSANDERHYLF,Александергильф,Доброалександровка,Доброалександровка,Aleksanderhylf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-VATERLOO,Ватерлоо,Ставки,Ставки,Vaterloo,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-VORMS,Вормс,Виноградное,Виноградное,Vorms,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-HYLDENDORF,Гильдендорф,Красносёлка,Красносёлка,Hyldendorf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-HROSS-LYBENTAL,Гросс-Либенталь,Великодолинское,Великодолинское,Hross-Lybental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-ZELTS,Зельц,Лиманское,Лиманское,Zelts,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-YOZEFSTAL,Йозефсталь,Йосиповка,Йосиповка,Yozefstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-KANDEL,Кандель,Лиманское,Лиманское,Kandel,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-KARLSTAL,Карлсталь,Широкое,Широкое,Karlstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-KLEYN-LYBENTAL,Клейн-Либенталь,Малодолинское,Малодолинское,Kleyn-Lybental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-LANDAU,Ландау,Широколановка,Широколановка,Landau,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-LYUSTDORF-2,Люстдорф,Черноморка,Черноморка,Lyustdorf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-MANHEYM,Мангейм,Каменка,Каменка,Manheym,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-MARYENTAL,Мариенталь,Марьяновка,Марьяновка,Maryental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-NEYBURH,Нейбург,Новоградковка,Новоградковка,Neyburh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-NEY-FREYDENTAL,Ней-Фрейденталь,Мариново,Мариново,Ney-Freydental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-PETERSTAL,Петерсталь,Петродолинское,Петродолинское,Peterstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-RASHTATT,Раштатт,Поречье,Поречье,Rashtatt,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-RORBAKH,Рорбах,Новосветловка,Новосветловка,Rorbakh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-STRASBURH,Страсбург,Кучурган,Кучурган,Strasburh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-FREYDENTAL,Фрейденталь,Мирное,Мирное,Freydental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-FRANTSFELD,Францфельд,Надлиманское,Надлиманское,Frantsfeld,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-SHPEYER,Шпейер,Песчаное,Песчаное,Shpeyer,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-ODES-ELZAS,Эльзас,Щербанка,Щербанка,Elzas,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии)
-UA-OD-TIRA-ANTONOVKA,Антоновка,,,Antonovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BAKALOVO,Бакалово,,,Bakalovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BETSYLOVO,Бецилово,,,Betsylovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BLAHODATNOE,Благодатное,,,Blahodatnoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BOHUNOVO,Богуново,,,Bohunovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BRYNOVKA,Бриновка,,,Brynovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BURDOVKA,Бурдовка,,,Burdovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VASYLEVKA,Васильевка,,,Vasylevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VELYKAYA-MYKHAYLOVKA,Великая Михайловка,Гросулово,Гросулово,Velykaya-Mykhaylovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VELYKOKOMAROVKA,Великокомаровка,,,Velykokomarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VELYKOPLOSKOE,Великоплоское,,,Velykoploskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VESYOLYY-KUT,Весёлый Кут,,,Vesyolyy-Kut,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VYNOHRADAR,Виноградарь,,,Vynohradar,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-VOYNYCHEVO,Войничево,,,Voynychevo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-HAVYNOSY,Гавиносы,,,Havynosy,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-HOREVKA,Горьевка,,,Horevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-HREBENYKY,Гребеники,,,Hrebenyky,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-DEMYDOVO,Демидово,,,Demydovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-DMYTRYEVKA,Дмитриевка,,,Dmytryevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-DOLYNSKOE,Долинское,,,Dolynskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-ELYZAVETOVKA,Елизаветовка,,,Elyzavetovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-EREMEEVKA,Еремеевка,,,Eremeevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-ZAKHAREVKA,Захарьевка,Фрунзовка,Фрунзовка,Zakharevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-YVANOVKA,Ивановка,,,Yvanovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KAMENKA,Каменка,,,Kamenka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KARABANOVO,Карабаново,,,Karabanovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KARPOVKA,Карповка,,,Karpovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KATARZHYNO,Катаржино,Знаменка,Знаменка,Katarzhyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KOMAROVKA,Комаровка,,,Komarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KONTSEBA,Концеба,,,Kontseba,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KOSHARY,Кошары,,,Koshary,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-KUCHURHAN,Кучурган,,,Kuchurhan,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-LENYNTAL,Ленинталь,,,Lenyntal,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-LYMANSKOE,Лиманское,,,Lymanskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-LUCHYNSKOE,Лучинское,,,Luchynskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-MALAYA-MYKHAYLOVKA,Малая Михайловка,,,Malaya-Mykhaylovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-MARDAROVKA,Мардаровка,,,Mardarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-MARKOVKA,Марковка,,,Markovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-MYHAEVO,Мигаево,,,Myhaevo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-NADEZHDOVKA,Надеждовка,,,Nadezhdovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-NOVOBORYSOVKA,Новоборисовка,,,Novoborysovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-NOVOPETROVKA,Новопетровка,,,Novopetrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-NOVOSAVYTSKOE,Новосавицкое,,,Novosavytskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-NOVOSYOLOVKA,Новосёловка,,,Novosyolovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PAVLOVKA,Павловка,,,Pavlovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PARKANY,Парканы,,,Parkany,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PEREKRESTOVO,Перекрестово,,,Perekrestovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PETROVKA,Петровка,,,Petrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PLOSKOE,Плоское,,,Ploskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-POKROVKA,Покровка,,,Pokrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-PONYATOVKA,Понятовка,,,Ponyatovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-RAZDELNAYA,Раздельная,,,Razdelnaya,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-ROZALEVKA,Розалевка,,,Rozalevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SAVVYNO,Саввино,,,Savvyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SVYNAYA,Свиная,Очеретовка,Очеретовка,Svynaya,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SERBKA,Сербка,,,Serbka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SLAVYANOSERBKA,Славяносербка,,,Slavyanoserbka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SOSHE-OSTROVSKOE,Соше-Островское,,,Soshe-Ostrovskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-STAROSTYNO,Старостино,,,Starostyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-STEPANOVKA,Степановка,,,Stepanovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-STOYANOVO,Стояново,,,Stoyanovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-TARASOVKA,Тарасовка,,,Tarasovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-TOROSOVO,Торосово,,,Torosovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-TROSTYANETS,Тростянец,,,Trostyanets,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-TSEBRYKOVO,Цебриково,,,Tsebrykovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-CHABANKA,Чабанка,,,Chabanka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-CHOBRUCHY,Чобручи,,,Chobruchy,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-SHCHERBANKA,Щербанка,,,Shcherbanka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-YAKOVLEVKA,Яковлевка,,,Yakovlevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки)
-UA-OD-TIRA-BERHDORF,Бергдорф,Колосово,Колосово,Berhdorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-HLYUKSTAL,Глюксталь,Глиное,Глиное,Hlyukstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-HOFNUNHSTAL,Гофнунгсталь,Цебриково,Цебриково,Hofnunhstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-KASSEL,Кассель,Великокомаровка,Великокомаровка,Kassel,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-KLEYN-BERHDORF,Клейн-Бергдорф,,,Kleyn-Berhdorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-NEYDORF,Нейдорф,Карманово,Карманово,Neydorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-TIRA-FRYDRYKHSTAL,Фридрихсталь,,,Frydrykhstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии)
-UA-OD-ANAN-ANANEV,Ананьев,"уездн. г., слободы: Липецкое, Коховка, Жеребково","уездн. г., слободы: Липецкое, Коховка, Жеребково",Ananev,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-AHAFYEVKA,Агафиевка,,,Ahafyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ADAMOVKA,Адамовка,,,Adamovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-AMVROSYEVO,Амвросиево,,,Amvrosyevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ANDREEVKA,Андреевка,,,Andreevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ANTONOVKA,Антоновка,,,Antonovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ARCHEPYTOVKA,Арчепитовка,,,Archepytovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BAYTALY,Байталы,,,Baytaly,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BAKSHA,Бакша,,,Baksha,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BERYOZOVKA,Берёзовка,м.,м.,Beryozovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BOBRYK,Бобрик,1-й и 2-й,1-й и 2-й,Bobryk,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BOHDANOVKA,Богдановка,,,Bohdanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BOHOLYUBOVKA,Боголюбовка,,,Boholyubovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BOKOVO,Боково,,,Bokovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BOLSHAYA-VRADYEVKA,Большая Врадиевка,,,Bolshaya-Vradyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-BONDAREVO,Бондарево,,,Bondarevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VALEHOTSULOVO,Валегоцулово,Долинское,Долинское,Valehotsulovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VASYLEVKA,Васильевка,,,Vasylevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VELYKAYA-KONDRATOVKA,Великая Кондратовка,,,Velykaya-Kondratovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VYKTOROVKA,Викторовка,,,Vyktorovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VLADYMYROVKA,Владимировка,,,Vladymyrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-VOYNYCHEVO,Войничево,,,Voynychevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-HANDRABURY,Гандрабуры,,,Handrabury,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-HVOZDAVKA,Гвоздавка,1-я и 2-я,1-я и 2-я,Hvozdavka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-DEMYDOVO,Демидово,,,Demydovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-DEMYDOVKA,Демидовка,,,Demydovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-DOBRYANKA,Добрянка,,,Dobryanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-DRAHUSHANY,Драгушаны,,,Drahushany,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-DUBOVO,Дубово,,,Dubovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-EKATERYNOVKA,Екатериновка,,,Ekaterynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ZAVODOVKA,Заводовка,,,Zavodovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ZELENOHORSKOE,Зеленогорское,,,Zelenohorskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-YVANOVKA,Ивановка,,,Yvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-YSAEVO,Исаево,,,Ysaevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KAYRY,Каиры,,,Kayry,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KALYNOVKA,Калиновка,,,Kalynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KAMENKA,Каменка,,,Kamenka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KANDYBYNO,Кандыбино,,,Kandybyno,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KARABANOVO,Карабаново,,,Karabanovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KACHUROVKA,Качуровка,,,Kachurovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KOZATSKOE,Козацкое,,,Kozatskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KOKHANOVKA,Кохановка,,,Kokhanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KRASNOPOL,Краснополь,,,Krasnopol,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KRYVOE-OZERO,Кривое Озеро,,,Kryvoe-Ozero,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KRYNYCHKY,Кринички,,,Krynychky,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KRUTYE,Крутые,,,Krutye,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-KURYSOVO,Курисово,,,Kurysovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-LEVADOVKA,Левадовка,,,Levadovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-LYUBASHYOVKA,Любашёвка,,,Lyubashyovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MALAYA-VRADYEVKA,Малая Врадиевка,,,Malaya-Vradyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MALAYA-KONDRATOVKA,Малая Кондратовка,,,Malaya-Kondratovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MALOYAROSLAVETS,Малоярославец,,,Maloyaroslavets,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MARYNOVKA,Мариновка,,,Marynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MARYANOVKA,Марьяновка,,,Maryanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MYKHAYLOVKA,Михайловка,,,Mykhaylovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-MOSTOVOE,Мостовое,,,Mostovoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NYKOLAEVKA,Николаевка,Николаевка-Новороссийская,Николаевка-Новороссийская,Nykolaevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOANDREEVKA,Новоандреевка,,,Novoandreevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOHEORHYEVKA,Новогеоргиевка,,,Novoheorhyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOHRYHOREVKA,Новогригорьевка,,,Novohryhorevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOYVANOVKA,Новоивановка,,,Novoyvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOPAVLOVKA,Новопавловка,,,Novopavlovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOPETROVSKOE,Новопетровское,,,Novopetrovskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-NOVOTROYTSKOE,Новотроицкое,,,Novotroytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-OKNY,Окны,Красные Окны,Красные Окны,Okny,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-OLSHANKA,Ольшанка,,,Olshanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-OSYPOVKA,Осиповка,,,Osypovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-OSTROVKA,Островка,,,Ostrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-PASYTSELY,Пасицелы,,,Pasytsely,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-PERELETY,Перелеты,,,Perelety,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-PETROVKA,Петровка,,,Petrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-POKROVKA,Покровка,,,Pokrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-POLYANETSKOE,Полянецкое,,,Polyanetskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-RAUKHOVKA,Рауховка,,,Raukhovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-ROMANOVKA,Романовка,,,Romanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SAVRAN,Саврань,,,Savran,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SVYATOTROYTSKOE,Святотроицкое,,,Svyatotroytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SELYVANOVKA,Селивановка,,,Selyvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SERHEEVKA,Сергеевка,,,Serheevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SYROTYNKA,Сиротинка,,,Syrotynka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SKOSAREVKA,Скосаревка,,,Skosarevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SOFYEVKA,Софиевка,,,Sofyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-STAVROVO,Ставрово,,,Stavrovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-STANYSLAVKA,Станиславка,,,Stanyslavka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-STRYUKOVO,Стрюково,,,Stryukovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SUKHANOVKA,Сухановка,,,Sukhanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-TOCHYLOVO,Точилово,,,Tochylovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-TROYTSKOE,Троицкое,,,Troytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-FEDOROVKA,Федоровка,,,Fedorovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-FLORA,Флора,,,Flora,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-TSYBULEVKA,Цыбулевка,,,Tsybulevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-CHERNOVO,Черново,,,Chernovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SHAYTANKA,Шайтанка,,,Shaytanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SHEVCHENKOVO,Шевченково,,,Shevchenkovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SHYRYAEVO,Ширяево,Степановка,Степановка,Shyryaevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-SHYMKOVO,Шимково,,,Shymkovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-ANAN-YASENOVO,Ясеново,1-е и 2-е,1-е и 2-е,Yasenovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)"
-UA-OD-BALT-BALTA,Балта,уездн. г.,уездн. г.,Balta,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-AKULYNOVKA,Акулиновка,,,Akulynovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-ANDRYYASHEVKA,Андрияшевка,,,Andryyashevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BAKSHA,Бакша,,,Baksha,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BANDUROVO,Бандурово,,,Bandurovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BARANOVO,Бараново,,,Baranovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BELYNO,Белино,,,Belyno,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BERYOZOVKA,Берёзовка,,,Beryozovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BYRZULA,Бирзула,Подольск,Подольск,Byrzula,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BOBRYK,Бобрик,,,Bobryk,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BORSUKY,Борсуки,,,Borsuky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BUDEY,Будеи,,,Budey,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-BURYLOVO,Бурилово,,,Burylovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-VELYKAYA-MECHETNYA,Великая Мечетня,,,Velykaya-Mechetnya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-VELYKYY-FONTAN,Великий Фонтан,,,Velykyy-Fontan,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-VOLOVA,Волова,,,Volova,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HEDERYMOVO,Гедеримово,,,Hederymovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HERBYNO,Гербино,,,Herbyno,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HETMANOVKA,Гетмановка,,,Hetmanovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HLUBOCHOK,Глубочок,,,Hlubochok,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HOLMA,Гольма,,,Holma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HONORATA,Гонората,,,Honorata,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HORYACHEVKA,Горячевка,,,Horyachevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HRABOVO,Грабово,,,Hrabovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-HRUSHKA,Грушка,,,Hrushka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-DANYLOVKA,Даниловка,,,Danylovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-DEMYDOVKA,Демидовка,,,Demydovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-DZHUHASTROVO,Джугастрово,,,Dzhuhastrovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-DYBROVKA,Дибровка,,,Dybrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-DUBYNOVO,Дубиново,,,Dubynovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-EVDOKYEVKA,Евдокиевка,,,Evdokyevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-EVTODYYA,Евтодия,,,Evtodyya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-ZAHNYTKOV,Загнитков,,,Zahnytkov,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-ZALESE,Залесье,,,Zalese,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-YVASHKOV,Ивашков,,,Yvashkov,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KAETANOVKA,Каетановка,,,Kaetanovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KAMENNYY-MOST,Каменный Мост,,,Kamennyy-Most,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KAPUSTYANKA,Капустянка,,,Kapustyanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KARMALYUKOVKA,Кармалюковка,,,Karmalyukovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KASPEROVKA,Касперовка,,,Kasperovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KYRYLLOVKA,Кирилловка,,,Kyryllovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KLYMENTOVO,Климентово,,,Klymentovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KODYMA,Кодыма,м.,м.,Kodyma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KOZATSKOE,Козацкое,,,Kozatskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KONTSEBA,Концеба,,,Kontseba,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KORYTNOE,Корытное,,,Korytnoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KOSY,Косы,,,Kosy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KRYNYCHKY,Кринички,,,Krynychky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KRUTYE,Крутые,,,Krutye,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KUZMYN,Кузьмин,,,Kuzmyn,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-LABUSHNOE,Лабушное,,,Labushnoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-LESNYCHOVKA,Лесничовка,,,Lesnychovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-LYPETSKOE,Липецкое,,,Lypetskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-LYUBOMYRKA,Любомирка,,,Lyubomyrka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-MALAYA-MECHETNYA,Малая Мечетня,,,Malaya-Mechetnya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-MALYY-FONTAN,Малый Фонтан,,,Malyy-Fontan,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-MOSHNYAHY,Мошняги,,,Moshnyahy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NEDELKOVO,Неделково,,,Nedelkovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NEMYROVSKOE,Немировское,,,Nemyrovskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NESTOYTA,Нестоита,,,Nestoyta,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NYKOLAEVKA,Николаевка,,,Nykolaevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NOVOPOL,Новополь,,,Novopol,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-OBZHYLOE,Обжилое,,,Obzhyloe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-OLSHANKA,Ольшанка,,,Olshanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-OSYCHKY,Осички,,,Osychky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PASAT,Пасат,,,Pasat,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PASYTSELY,Пасицелы,,,Pasytsely,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PEREYMA,Перейма,,,Pereyma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PERELETY,Перелеты,,,Perelety,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PESCHANAYA,Песчаная,м.,м.,Peschanaya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PETROVKA,Петровка,,,Petrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PYROZHNAYA,Пирожная,,,Pyrozhnaya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PYSAREVKA,Писаревка,,,Pysarevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PLOSKOE,Плоское,,,Ploskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-POZNANKA,Познанка,1-я и 2-я,1-я и 2-я,Poznanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-POLYANETSKOE,Полянецкое,,,Polyanetskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-PUZHAYKOVO,Пужайково,,,Puzhaykovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-RAKULOVO,Ракулово,,,Rakulovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SAVRAN,Саврань,м.,м.,Savran,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SARAZHYNKA,Саражинка,,,Sarazhynka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SEMENOVKA,Семеновка,,,Semenovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SERBY,Сербы,,,Serby,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SLOBODKA,Слободка,,,Slobodka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SMOLYANKA,Смолянка,,,Smolyanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-STRYMBA,Стримба,,,Strymba,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SYROVATSKOE,Сыроватское,,,Syrovatskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-TYMKOVO,Тимково,,,Tymkovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-TREDUBY,Тредубы,,,Treduby,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-TROYANSKOE,Троянское,,,Troyanskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-FEDOROVKA,Федоровка,,,Fedorovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-FERNATYYA,Фернатия,,,Fernatyya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-KHASHCHEVATOE,Хащеватое,,,Khashchevatoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-CHERNECHE,Чернече,,,Cherneche,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SHERSHENTSY,Шершенцы,,,Shershentsy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-SHUMYLOVO,Шумилово,,,Shumylovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-YUZEFPOL,Юзефполь,,,Yuzefpol,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-BALT-YASYNOVO,Ясиново,,,Yasynovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки)
-UA-OD-AKKE-AKKERMAN,Аккерман,"уездн. г., посады: Турлаки, Папушой, Шабо","уездн. г., посады: Турлаки, Папушой, Шабо",Akkerman,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ABAKLYDZHABA,Абаклыджаба,,,Abaklydzhaba,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ALKALYYA,Алкалия,Широкое,Широкое,Alkalyya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ANDREEVKA,Андреевка,,,Andreevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ANNOVKA,Анновка,,,Annovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BAZARYANKA,Базарьянка,,,Bazaryanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BAYRAMCHA,Байрамча,Николаевка-Новороссийская,Николаевка-Новороссийская,Bayramcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BALABANKA,Балабанка,,,Balabanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BELENKOE,Беленькое,,,Belenkoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BEZYMYANKA,Безымянка,,,Bezymyanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BORYSOVKA,Борисовка,,,Borysovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BRYTOVKA,Бритовка,,,Brytovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BUDAKY,Будаки,Приморское,Приморское,Budaky,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VASYLEVKA,Васильевка,,,Vasylevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VELYKOMARYANOVKA,Великомарьяновка,,,Velykomaryanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VESYOLAYA-BALKA,Весёлая Балка,,,Vesyolaya-Balka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VYSHNYOVOE,Вишнёвое,,,Vyshnyovoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VOZNESENKA,Вознесенка,1-я и 2-я,1-я и 2-я,Voznesenka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-VYPASNOE,Выпасное,Турлаки,Турлаки,Vypasnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-DYVYZYYA,Дивизия,,,Dyvyzyya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-DMYTROVKA,Дмитровка,,,Dmytrovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-DOLYNOVKA,Долиновка,,,Dolynovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ZHYOLTYY-YAR,Жёлтый Яр,,,Zhyoltyy-Yar,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ZABARY,Забары,,,Zabary,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ZARYA,Заря,Камчик,Камчик,Zarya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-YVANOVKA,Ивановка,,,Yvanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KAZATSKOE,Казацкое,,,Kazatskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KAYRY,Каиры,,,Kayry,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KARNALEEVKA,Карналеевка,,,Karnaleevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KEBABCHA,Кебабча,,,Kebabcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KOZATSKOE,Козацкое,,,Kozatskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KORKMAZY,Коркмазы,,,Korkmazy,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KRASNAYA-KOSA,Красная Коса,,,Krasnaya-Kosa,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KRUTOYAROVKA,Крутояровка,,,Krutoyarovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KULEVCHA,Кулевча,,,Kulevcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KURORTNOE,Курортное,,,Kurortnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-LEBEDEVKA,Лебедевка,,,Lebedevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-LYMAN,Лиман,Золокары,Золокары,Lyman,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MALOYAROSLAVETS,Малоярославец,,,Maloyaroslavets,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MARAZLYEVKA,Маразлиевка,,,Marazlyevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MARYANOVKA,Марьяновка,,,Maryanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MYKHAYLOVKA,Михайловка,,,Mykhaylovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MOLOHA,Молога,,,Moloha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-MONASHY,Монаши,,,Monashy,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-NADRECHNOE,Надречное,,,Nadrechnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-NYKOLAEVKA,Николаевка,,,Nykolaevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-PLAKHTEEVKA,Плахтеевка,,,Plakhteevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-PODHORNOE,Подгорное,,,Podhornoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-POPAZDRA,Попаздра,,,Popazdra,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-PRYMORSKOE,Приморское,Будаки,Будаки,Prymorskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-PRYAMOBALKA,Прямобалка,,,Pryamobalka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-ROYLYANKA,Ройлянка,,,Roylyanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-RUSSKAYA-YVANOVKA,Русская Ивановка,,,Russkaya-Yvanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SADOVOE,Садовое,,,Sadovoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SALHANY,Салганы,,,Salhany,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SEMYONOVKA,Семёновка,,,Semyonovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SERHEEVKA,Сергеевка,,,Serheevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-STAROKAZACHE,Староказачье,,,Starokazache,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-STRUMOK,Струмок,,,Strumok,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SUKHOLUZHE,Сухолужье,,,Sukholuzhe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-TATARBUNARY,Татарбунары,м.,м.,Tatarbunary,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-TRAPOVKA,Траповка,,,Trapovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-TUZLY,Тузлы,,,Tuzly,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-UDOBNOE,Удобное,,,Udobnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-FARAONOVKA,Фараоновка,,,Faraonovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-KHANKYSHLO,Ханкишло,,,Khankyshlo,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-TSARYCHANKA,Царичанка,,,Tsarychanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SHABO,Шабо,колония и посад,колония и посад,Shabo,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-SHYROKOE,Широкое,Алкалия,Алкалия,Shyrokoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-YAROSLAVKA,Ярославка,,,Yaroslavka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады)
-UA-OD-AKKE-BURHUDZHY,Бургуджи,Виноградовка,Виноградовка,Burhudzhy,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-HLAVAN,Главан,,,Hlavan,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-HOLYTSA,Голица,,,Holytsa,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-DELZHYLER,Дельжилер,Дмитровка,Дмитровка,Delzhyler,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-DEVLET-AHACH,Девлет-Агач,Делень,Делень,Devlet-Ahach,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-EVHENOVKA,Евгеновка,,,Evhenovka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-ZADUNAEVKA,Задунаевка,,,Zadunaevka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-YVANOVO-BOLHARSKOE,Иваново-Болгарское,,,Yvanovo-Bolharskoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-KAMCHYK,Камчик,Заря,Заря,Kamchyk,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-KULEVCHA-2,Кулевча,,,Kulevcha,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-NOVO-YVANOVKA,Ново-Ивановка,,,Novo-Yvanovka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-OSTROVNOE,Островное,,,Ostrovnoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-PERSHOTRAVNEVOE,Першотравневое,Гасан-Аспага,Гасан-Аспага,Pershotravnevoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-ROVNOE,Ровное,Купоран,Купоран,Rovnoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-SELYOHLO,Селиогло,Холмское,Холмское,Selyohlo,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-TVARDYTSA,Твардица,,,Tvardytsa,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-TROPOKLO,Тропокло,,,Tropoklo,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-FANTANA-DZYNYLOR,Фантана-Дзинилор,Криничное,Криничное,Fantana-Dzynylor,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-CHUMLEKYOY,Чумлекиой,Виноградовка,Виноградовка,Chumlekyoy,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии)
-UA-OD-AKKE-ALT-POSTAL,Альт-Посталь,Малоярославец 2-й,Малоярославец 2-й,Alt-Postal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-ALT-ELFT,Альт-Эльфт,Садовое,Садовое,Alt-Elft,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-ARTSYZ,Арциз,Альт-Арциз,Альт-Арциз,Artsyz,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-BEREZYNA,Березина,Березино,Березино,Berezyna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-BORODYNO,Бородино,,,Borodyno,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-BRYENNA,Бриенна,,,Bryenna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-VYTTENBERH,Виттенберг,Малоярославец 1-й,Малоярославец 1-й,Vyttenberh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-HNADENTAL,Гнаденталь,Долиновка,Долиновка,Hnadental,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-HOFNUNHSFELD,Гофнунгсфельд,Надеждовка,Надеждовка,Hofnunhsfeld,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-DENEVYTS,Деневиц,Прямобалка,Прямобалка,Denevyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-KATSBAKH,Кацбах,Лужанка,Лужанка,Katsbakh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-KLYASTYTS,Клястиц,Весёлая Долина,Весёлая Долина,Klyastyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-KRASNA,Красна,Красное,Красное,Krasna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-KULM,Кульм,Подгорное,Подгорное,Kulm,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-LEYPTSYH,Лейпциг,Серпневое,Серпневое,Leyptsyh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-LYKHTENTAL,Лихтенталь,Светлодолинское,Светлодолинское,Lykhtental,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-MALOYAROSLAVETS-2,Малоярославец,1-й и 2-й,1-й и 2-й,Maloyaroslavets,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-NEY-ARTSYZ,Ней-Арциз,Вишняки,Вишняки,Ney-Artsyz,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-NEY-POSTAL,Ней-Посталь,Долиновка,Долиновка,Ney-Postal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-NEY-ELFT,Ней-Эльфт,Новосёловка,Новосёловка,Ney-Elft,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-PARYZH,Париж,Весёлый Кут,Весёлый Кут,Paryzh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-PLOTSK,Плоцк,,,Plotsk,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-SARATA,Сарата,,,Sarata,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-TARUTYNO,Тарутино,,,Tarutyno,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-TEPLYTS,Теплиц,Теплица,Теплица,Teplyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-FERE-SHAMPENUAZ-1-Y,Фере-Шампенуаз 1-й,,,Fere-Shampenuaz-1-Y,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-FERE-SHAMPENUAZ-2-Y,Фере-Шампенуаз 2-й,,,Fere-Shampenuaz-2-Y,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-FRYDENSTAL,Фриденсталь,Мирнополье,Мирнополье,Frydenstal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-AKKE-SHABO-2,Шабо,швейцарско-немецкая,швейцарско-немецкая,Shabo,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии)
-UA-OD-IZMA-YZMAYL,Измаил,уездн. г.,уездн. г.,Yzmayl,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-KYLYYA,Килия,"г., сл. Омарбия","г., сл. Омарбия",Kylyya,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-RENY,Рени,г.,г.,Reny,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-VYLKOVO,Вилково,посад,посад,Vylkovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-BROSKA,Броска,,,Broska,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-DOLYNSKOE,Долинское,Анадоль,Анадоль,Dolynskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-DRAKULYA,Дракуля,Трудовое,Трудовое,Drakulya,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-ZHEBRYYANY,Жебрияны,Приморское,Приморское,Zhebryyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-KAMYSHOVKA,Камышовка,,,Kamyshovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-KYSLYTSA,Кислица,,,Kyslytsa,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-LARZHANKA,Ларжанка,,,Larzhanka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-LESKY,Лески,,,Lesky,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-LYMANSKOE,Лиманское,Фрикацей,Фрикацей,Lymanskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-MATROSKA,Матроска,,,Matroska,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-MYRNOE,Мирное,,,Myrnoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-MURAVLYOVKA,Муравлёвка,,,Muravlyovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-NEKRASOVKA,Некрасовка,Новая и Старая,Новая и Старая,Nekrasovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-NOVOSELSKOE,Новосельское,Сатуново,Сатуново,Novoselskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-OZYORNOE,Озёрное,Бабель,Бабель,Ozyornoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-ORLOVKA,Орловка,Картал,Картал,Orlovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-PERSHOTRAVNEVOE,Першотравневое,Гасан-Аспага,Гасан-Аспага,Pershotravnevoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-PLAVNY,Плавни,Барта,Барта,Plavny,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-SAFYANY,Сафьяны,,,Safyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-STARYE-TROYANY,Старые Трояны,,,Starye-Troyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-SUVOROVO,Суворово,Шикирли-Китай,Шикирли-Китай,Suvorovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-UTKONOSOVKA,Утконосовка,Эрдек-Бурну,Эрдек-Бурну,Utkonosovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-SHEVCHENKOVO,Шевченково,Карамахмет,Карамахмет,Shevchenkovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)"
-UA-OD-IZMA-BOLHRAD,Болград,центр колоний,центр колоний,Bolhrad,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-AVDARMA,Авдарма,,,Avdarma,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-BANOVKA,Бановка,,,Banovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-BOLBOKA,Болбока,Котловина,Котловина,Bolboka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-VAYSAL,Вайсал,Васильевка,Васильевка,Vaysal,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-VLADYCHEN,Владычень,Импуцита,Импуцита,Vladychen,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-HAVANOASA,Гаваноаса,,,Havanoasa,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-HOLYTSA,Голица,,,Holytsa,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-DMYTROVKA,Дмитровка,,,Dmytrovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-ERDEK-BURNU,Ердек-Бурну,Утконосовка,Утконосовка,Erdek-Burnu,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-YSERLYYA,Исерлия,Вольное,Вольное,Yserlyya,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KALCHEVA,Калчева,,,Kalcheva,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KARAKURT,Каракурт,Жовтневое — албанская колония,Жовтневое — албанская колония,Karakurt,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KYRNYCHKY,Кирнички,,,Kyrnychky,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KONHAZ,Конгаз,,,Konhaz,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KRYNYCHNOE,Криничное,Чишма-Варуита,Чишма-Варуита,Krynychnoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KUBEY,Кубей,Червоноармейское,Червоноармейское,Kubey,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-KURCHYY,Курчий,Виноградовка,Виноградовка,Kurchyy,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-NAHORNOE,Нагорное,Карагач,Карагач,Nahornoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-NOVAYA-YVANOVKA,Новая Ивановка,,,Novaya-Yvanovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-NOVYE-TROYANY,Новые Трояны,,,Novye-Troyany,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-OHORODNOE,Огородное,Чийшия,Чийшия,Ohorodnoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-OREKHOVKA,Ореховка,Пандаклия,Пандаклия,Orekhovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-TABAKY,Табаки,,,Tabaky,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-TASHBUNAR,Ташбунар,Каменка,Каменка,Tashbunar,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-OD-IZMA-SHYKYRLY-KYTAY,Шикирли-Китай,Суворово,Суворово,Shykyrly-Kytay,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)"
-UA-R8085-6-2-ALEKSANDROVKA,Александровка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-ANDREEVKA,Андреевка,,Андреевка / д. Андреевка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-ANETOVA,Анетова,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-ANETOVKA,Анетовка,,Анетовка / д. Анетовка / дер. Анетовка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-BEREZOVKA,Березовка,,,,,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-BOGDANOVKA,Богдановка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-BONDARENKO,Бондаренко,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-VASVODSKOE,Васводское (?),,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-VLADIMIROVKA,Владимировка,,д. Владимировка / дер. Владимировка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-VOZNESENSK,Вознесенск,,,,,,Voznesensk,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-GANINKA,Ганинка (?),,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-GRIGOREVKA,Григорьевка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-DIMITROVKA,Димитровка,,Димитровка / с. Димитровка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-DMITRIEVKA,Дмитриевка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-DRUZHELYUBOVKA,Дружелюбовка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-ZELENYYDUBINOK,Зеленый Дубинок (?),,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-KAPITANKA,Капитанка,,Капитанка / д. Капитанка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-KATERINOVKA,Катериновка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-KEMPERA,Кемпера (?),,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-MANGEYMOVKA,Мангеймовка,,,,,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-MARYANOVKA,Марьяновка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-MIKHAYLOVKA,Михайловка,,Михайловка / к. Михайловка / с. Михайловка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NIKOLAEVKA,Николаевка,,Николаевка / м. Николаевка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVAYA-SLOBODKA,Новая-Слободка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVO-VLADIMIROVKA,Ново-Владимировка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVO-IVANOVKA,Ново-Ивановка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVO-KRASNOE,Ново-Красное,,Ново-Красное / Новокрасное,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVO-PAVLOVKA,Ново-Павловка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVOSELOVKA,Новоселовка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-NOVOSLOBODKA,Новослободка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-RADEKOVA,Радекова (?),,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-RASHTADT,Раштадт,,"с. Раштадт / с. Раштадт, Возн. уезд. / с. Раштадт, Вознес. уезд. / с. Раштадт, Вознесен. уезд.",,,,Voznesensk,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-RYBALKA,Рыбалка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-SEKRETARKA,Секретарка,,,,,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-SERBULOVKA,Сербуловка,,Сербуловка / м. Сербуловка / с. Сербуловка,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-SOLONNOE,Солонное,,м. Солонное / с. Солонное,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-TIMOFEEVKA,Тимофеевка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-2-ULYANOVKA,Ульяновка,,,,,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-3-LIUBOPOL,Любополь,,,,village,,Odesa,,,,Антоно-Кодинцевская волость за актами справи Р-8085/6/3.
-UA-R8085-6-3-ANATOLYEVKA,Анатольевка,,,,,,,,,,Історична назва за справою Р-8085/6/3. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-3-OCHAKIV,Очаков,,,,town,,,,,,Історична назва за справою Р-8085/6/3.
-UA-R8085-6-3-SULZ,Зульц,,,,village,,,,,,Згадано в серії актів Ландауської волості. Сучасна географічна прив’язка потребує перевірки.
-UA-R8085-6-3-ROKOVO,Роково?,,,,village,,,,,,"Попереднє читання назви у справі Р-8085/6/3, арк. 8 зв."
-UA-R8085-6-4-ALEKSANDROVKA,Александровка,,,,,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-BELOUSSKIE-MOGILY,Белоусские Могилы (?),,Белоусские Могилы,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-GRIGORIOPOL,Григориополь,,,,,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-GURTOP,хутор [Гуртоп?],,Гуртоп (?),,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-DELAKEU,Делакеу,,,,,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-DUBOSSARY,Дубассар,,Дубоссары,,,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-KANAY,хут. [Канай?],,Канай (?),,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-KOROTNOE,Коротное,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-MALAESHTY,Малаешты,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-MARYANOVKA,Марьяновка,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-NEZAVERTAYLOVKA,Незавертайловка,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-NOVOGRIGORYEVKA,Новогригорьевка,,,,,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-RAKOVO,Раково,,,,,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-SLAVYANO-SERBKA,Славяно-Сербка,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-SREDNIE-LAGERI,Средние Лагери,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-TASHLYK,Ташлык,,,,,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-TERNOVKA,Терновка,,,,,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-4-TROITSKOE,Троицкое,,,,,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.
-UA-R8085-6-3-GOYUKSTAL,Гоюксталь?,,,,village,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-3-LANDAU-VOLOST,Ландауская волость,,,,volost,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-3-KURYSOVO-POKROV-VOLOST,Курисово-Покровская волость,,,,volost,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-3-ANTONO-KODYNTSEVO-VOLOST,Антоно-Кодинцевская волость,,,,volost,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-TIRASPOL,Тирасполь,,,,місто,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-TIRASPOL-UYEZD,Тираспольский уезд,,,,повіт,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-KOROTNOE,Коротное,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-SARABUZ,Сарабуз?,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-TASHLYK,Ташлык?,,,,,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-KARAHASH-BALKA,Карагашская балка?,,,,балка,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-SLOBODZEYA,Слободзея,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-KRUHLINO,Круглино?,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-HLINNOY,Глинной?,,,,хутір,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-KOBELYAKI,Кобеляки,,,,місто,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
-UA-R8085-6-7-TERNOVKA,Терновка,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.
+﻿place_id,name_historical,name_uk,name_alt,name_en,settlement_type,governorate_ri,district_ri,district_ussr,modern_region,renamed_ussr,notes,volost_historical
+UA-MK-ARBUZYNKA,с. Арбузинка,с-ще Арбузинка,,Arbuzynka,township,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Арбузинська волость Вознесенського пов.,
+UA-MK-ARBUZYNKA-VOLOST,Арбузинская волость,Арбузинська волость,,Arbuzynka Volost,volost,Kherson,Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Волость Вознесенського повіту,
+UA-MK-PRYBUZHANY,м. Ново-Кантакузенка,с. Прибужани,Кантакузенка,Prybuzhany (Novo-Kantakuzenka),township,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Перейменовано в УРСР на Прибужани,
+UA-MK-KOSTYANTYNIVKA,м. Константиновка,с-ще Костянтинівка,,Kostiantynivka,township,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Вознесенський повіт,
+UA-MK-POKROVKA-VOLOST,Покровская волость,Покровська волость,,Pokrovka Volost,volost,Kherson,Voznesensk,Веселинівський р-н,Mykolaiv Oblast,,Покровська волость Вознесенського пов.,
+UA-MK-SHCHERBANY,с. Щербанка,с. Щербані,,Shcherbany (Shcherbanka),village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт,
+UA-MK-BILOUSIVKA,с. Белоусовка,с. Білоусівка,,Bilousivka (Belousovka),village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт,
+UA-MK-VESELYNOVE,м. Веселиново,с-ще Веселинове,,Veselynove,township,Kherson,Yelisavetgrad / Voznesensk,Веселинівський р-н,Mykolaiv Oblast,,Вознесенський повіт,
+UA-MK-MYKHAILIVKA,с. Михайловка,с. Михайлівка,,Mykhailivka,village,Kherson,Yelisavetgrad / Voznesensk,Вознесенський р-н,Mykolaiv Oblast,,Вознесенський повіт,
+UA-MK-MARYANIVKA,с. Марьяновка,с. Мар’янівка,,Marianivka,village,Kherson,Yelisavetgrad / Voznesensk,Арбузинський р-н,Mykolaiv Oblast,,Арбузинська волость Вознесенського пов.,Арбузинская волость
+UA-OD-TROITSKE-BELYAEVKA,с. Троицкое,с. Троїцьке,,Troitske,village,Kherson,Odesa,Біляївський р-н,Odesa Oblast,,Одеський / Вознесенський повіт (потребує уточнення прив’язки у справі),
+UA-OD-ODES-ALEKSANDROVKA,Александровка,,,Aleksandrovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-BOLSHOY-FONTAN,Большой Фонтан,,,Bolshoy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-BURLACHYA-BALKA,Бурлачья Балка,,,Burlachya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-VELYKYY-DALNYK,Великий Дальник,,,Velykyy-Dalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-HNYLYAKOVO,Гниляково,Дачное,Дачное,Hnylyakovo,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-DALNYK,Дальник,1-й и 2-й,1-й и 2-й,Dalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-ZHEVAKHOVA-SLOBODKA,Жевахова Слободка,,,Zhevakhova-Slobodka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-YLYCHYOVKA,Ильичёвка,,,Ylychyovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-KRYVAYA-BALKA,Кривая Балка,,,Kryvaya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-KRYZHANOVKA,Крыжановка,,,Kryzhanovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-KUYALNYK,Куяльник,Большой и Малый,Большой и Малый,Kuyalnyk,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-LENPOSYOLOK,Ленпосёлок,,,Lenposyolok,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-LUZANOVKA,Лузановка,,,Luzanovka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-MALYY-FONTAN,Малый Фонтан,,,Malyy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-NERUBAYSKOE,Нерубайское,,,Nerubayskoe,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-PERESYP,Пересыпь,,,Peresyp,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-TATARKA,Татарка,Прилиманское,Прилиманское,Tatarka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-SREDNYY-FONTAN,Средний Фонтан,,,Srednyy-Fontan,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-SUKHOY-LYMAN,Сухой Лиман,,,Sukhoy-Lyman,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-USATOVO,Усатово,,,Usatovo,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-FOMYNA-BALKA,Фомина Балка,,,Fomyna-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-KHOLODNAYA-BALKA,Холодная Балка,,,Kholodnaya-Balka,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-LYUSTDORF,Люстдорф,Черноморка,Черноморка,Lyustdorf,suburb / hamlet / village,Kherson,Odesa,,Odesa Oblast,,Одесса (пригородные слободы и хутора),
+UA-OD-ODES-OVYDYOPOL,Овидиополь,,,Ovydyopol,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-AVHUSTOVKA,Августовка,,,Avhustovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ADAMOVKA,Адамовка,,,Adamovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ADZHYASKA,Аджиаска,Рыбаковка,Рыбаковка,Adzhyaska,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-AKATSYYA,Акация,Воронцовка,Воронцовка,Akatsyya,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ALTESTOVO,Алтестово,,,Altestovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ANTONOVO-KODYNTSEVO,Антоново-Кодинцево,Доброслав,Доброслав,Antonovo-Kodyntsevo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BARABOY,Барабой,,,Baraboy,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BELYAEVKA,Беляевка,,,Belyaevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BEREZANKA,Березанка,,,Berezanka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BLAHOEVO,Благоево,Большой Буялык,Большой Буялык,Blahoevo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BOLHARKA,Болгарка,,,Bolharka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-BURDOVKA,Бурдовка,,,Burdovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-VASYLEVKA,Васильевка,,,Vasylevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-VELYKAYA-BALKA,Великая Балка,,,Velykaya-Balka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-VYHODA,Выгода,,,Vyhoda,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-HRADENYTSY,Граденицы,,,Hradenytsy,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-HRYBOVKA,Грибовка,,,Hrybovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-DALNYK-2,Дальник,,,Dalnyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-EREMEEVKA,Еремеевка,,,Eremeevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-YVANOVKA,Ивановка,Малая Барановка,Малая Барановка,Yvanovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-YLYNKA,Ильинка,,,Ylynka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KAHARLYK,Кагарлык,,,Kaharlyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KALAHLYYA,Калаглия,,,Kalahlyya,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KAMENKA,Каменка,,,Kamenka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KAROLYNO-BUHAZ,Каролино-Бугаз,,,Karolyno-Buhaz,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KYSELYOVO,Киселёво,,,Kyselyovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KOVALYOVKA,Ковалёвка,,,Kovalyovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KORDON,Кордон,,,Kordon,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KOSHARY,Кошары,,,Koshary,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KRASNOSYOLKA,Красносёлка,,,Krasnosyolka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KUBANKA,Кубанка,,,Kubanka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-KURYSOVO-POKROVSKOE,Курисово-Покровское,Петровка,Петровка,Kurysovo-Pokrovskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-MALYY-BUYALYK,Малый Буялык,Свердлово,Свердлово,Malyy-Buyalyk,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-MARYNOVKA,Мариновка,,,Marynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-MAYAKY,Маяки,,,Mayaky,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-MYRNOE,Мирное,,,Myrnoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-NADLYMANSKOE,Надлиманское,,,Nadlymanskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-NYKOLAEVKA,Николаевка,,,Nykolaevka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-NOVAYA-DOFYNOVKA,Новая Дофиновка,,,Novaya-Dofynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-NOVOHRADKOVKA,Новоградковка,,,Novohradkovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-NOVOSELOVKA,Новоселовка,,,Novoselovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-OTRADOVO,Отрадово,,,Otradovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-PALYYOVO,Палиёво,,,Palyyovo,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-PETROVSKOE,Петровское,,,Petrovskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-POKROVKA,Покровка,,,Pokrovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-PROTOPOPOVKA,Протопоповка,,,Protopopovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ROKSOLANY,Роксоланы,,,Roksolany,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-SANZHEYKA,Санжейка,,,Sanzheyka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-SEVERYNOVKA,Севериновка,,,Severynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-STARAYA-DOFYNOVKA,Старая Дофиновка,,,Staraya-Dofynovka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-SYCHAVKA,Сычавка,,,Sychavka,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-TROYTSKOE,Троицкое,,,Troytskoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-TUZLY,Тузлы,,,Tuzly,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-SHYROKOE,Широкое,,,Shyrokoe,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-YASKY,Яски,Яськи,Яськи,Yasky,village / township / town,Kherson,Odesa,,Odesa Oblast,,Одесский уезд (православные сёла и местечки),
+UA-OD-ODES-ALEKSANDERHYLF,Александергильф,Доброалександровка,Доброалександровка,Aleksanderhylf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-VATERLOO,Ватерлоо,Ставки,Ставки,Vaterloo,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-VORMS,Вормс,Виноградное,Виноградное,Vorms,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-HYLDENDORF,Гильдендорф,Красносёлка,Красносёлка,Hyldendorf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-HROSS-LYBENTAL,Гросс-Либенталь,Великодолинское,Великодолинское,Hross-Lybental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-ZELTS,Зельц,Лиманское,Лиманское,Zelts,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-YOZEFSTAL,Йозефсталь,Йосиповка,Йосиповка,Yozefstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-KANDEL,Кандель,Лиманское,Лиманское,Kandel,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-KARLSTAL,Карлсталь,Широкое,Широкое,Karlstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-KLEYN-LYBENTAL,Клейн-Либенталь,Малодолинское,Малодолинское,Kleyn-Lybental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-LANDAU,Ландау,Широколановка,Широколановка,Landau,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-LYUSTDORF-2,Люстдорф,Черноморка,Черноморка,Lyustdorf,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-MANHEYM,Мангейм,Каменка,Каменка,Manheym,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-MARYENTAL,Мариенталь,Марьяновка,Марьяновка,Maryental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-NEYBURH,Нейбург,Новоградковка,Новоградковка,Neyburh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-NEY-FREYDENTAL,Ней-Фрейденталь,Мариново,Мариново,Ney-Freydental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-PETERSTAL,Петерсталь,Петродолинское,Петродолинское,Peterstal,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-RASHTATT,Раштатт,Поречье,Поречье,Rashtatt,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-RORBAKH,Рорбах,Новосветловка,Новосветловка,Rorbakh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-STRASBURH,Страсбург,Кучурган,Кучурган,Strasburh,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-FREYDENTAL,Фрейденталь,Мирное,Мирное,Freydental,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-FRANTSFELD,Францфельд,Надлиманское,Надлиманское,Frantsfeld,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-SHPEYER,Шпейер,Песчаное,Песчаное,Shpeyer,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-ODES-ELZAS,Эльзас,Щербанка,Щербанка,Elzas,colony (German),Kherson,Odesa,,Odesa Oblast,,Одесский уезд (немецкие колонии),
+UA-OD-TIRA-ANTONOVKA,Антоновка,,,Antonovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BAKALOVO,Бакалово,,,Bakalovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BETSYLOVO,Бецилово,,,Betsylovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BLAHODATNOE,Благодатное,,,Blahodatnoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BOHUNOVO,Богуново,,,Bohunovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BRYNOVKA,Бриновка,,,Brynovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BURDOVKA,Бурдовка,,,Burdovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VASYLEVKA,Васильевка,,,Vasylevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VELYKAYA-MYKHAYLOVKA,Великая Михайловка,Гросулово,Гросулово,Velykaya-Mykhaylovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VELYKOKOMAROVKA,Великокомаровка,,,Velykokomarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VELYKOPLOSKOE,Великоплоское,,,Velykoploskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VESYOLYY-KUT,Весёлый Кут,,,Vesyolyy-Kut,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VYNOHRADAR,Виноградарь,,,Vynohradar,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-VOYNYCHEVO,Войничево,,,Voynychevo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-HAVYNOSY,Гавиносы,,,Havynosy,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-HOREVKA,Горьевка,,,Horevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-HREBENYKY,Гребеники,,,Hrebenyky,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-DEMYDOVO,Демидово,,,Demydovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-DMYTRYEVKA,Дмитриевка,,,Dmytryevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-DOLYNSKOE,Долинское,,,Dolynskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-ELYZAVETOVKA,Елизаветовка,,,Elyzavetovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-EREMEEVKA,Еремеевка,,,Eremeevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-ZAKHAREVKA,Захарьевка,Фрунзовка,Фрунзовка,Zakharevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-YVANOVKA,Ивановка,,,Yvanovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KAMENKA,Каменка,,,Kamenka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KARABANOVO,Карабаново,,,Karabanovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KARPOVKA,Карповка,,,Karpovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KATARZHYNO,Катаржино,Знаменка,Знаменка,Katarzhyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KOMAROVKA,Комаровка,,,Komarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KONTSEBA,Концеба,,,Kontseba,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KOSHARY,Кошары,,,Koshary,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-KUCHURHAN,Кучурган,,,Kuchurhan,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-LENYNTAL,Ленинталь,,,Lenyntal,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-LYMANSKOE,Лиманское,,,Lymanskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-LUCHYNSKOE,Лучинское,,,Luchynskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-MALAYA-MYKHAYLOVKA,Малая Михайловка,,,Malaya-Mykhaylovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-MARDAROVKA,Мардаровка,,,Mardarovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-MARKOVKA,Марковка,,,Markovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-MYHAEVO,Мигаево,,,Myhaevo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-NADEZHDOVKA,Надеждовка,,,Nadezhdovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-NOVOBORYSOVKA,Новоборисовка,,,Novoborysovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-NOVOPETROVKA,Новопетровка,,,Novopetrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-NOVOSAVYTSKOE,Новосавицкое,,,Novosavytskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-NOVOSYOLOVKA,Новосёловка,,,Novosyolovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PAVLOVKA,Павловка,,,Pavlovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PARKANY,Парканы,,,Parkany,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PEREKRESTOVO,Перекрестово,,,Perekrestovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PETROVKA,Петровка,,,Petrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PLOSKOE,Плоское,,,Ploskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-POKROVKA,Покровка,,,Pokrovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-PONYATOVKA,Понятовка,,,Ponyatovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-RAZDELNAYA,Раздельная,,,Razdelnaya,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-ROZALEVKA,Розалевка,,,Rozalevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SAVVYNO,Саввино,,,Savvyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SVYNAYA,Свиная,Очеретовка,Очеретовка,Svynaya,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SERBKA,Сербка,,,Serbka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SLAVYANOSERBKA,Славяносербка,,,Slavyanoserbka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SOSHE-OSTROVSKOE,Соше-Островское,,,Soshe-Ostrovskoe,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-STAROSTYNO,Старостино,,,Starostyno,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-STEPANOVKA,Степановка,,,Stepanovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-STOYANOVO,Стояново,,,Stoyanovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-TARASOVKA,Тарасовка,,,Tarasovka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-TOROSOVO,Торосово,,,Torosovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-TROSTYANETS,Тростянец,,,Trostyanets,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-TSEBRYKOVO,Цебриково,,,Tsebrykovo,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-CHABANKA,Чабанка,,,Chabanka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-CHOBRUCHY,Чобручи,,,Chobruchy,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-SHCHERBANKA,Щербанка,,,Shcherbanka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-YAKOVLEVKA,Яковлевка,,,Yakovlevka,village / township,Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (сёла и местечки),
+UA-OD-TIRA-BERHDORF,Бергдорф,Колосово,Колосово,Berhdorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-HLYUKSTAL,Глюксталь,Глиное,Глиное,Hlyukstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-HOFNUNHSTAL,Гофнунгсталь,Цебриково,Цебриково,Hofnunhstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-KASSEL,Кассель,Великокомаровка,Великокомаровка,Kassel,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-KLEYN-BERHDORF,Клейн-Бергдорф,,,Kleyn-Berhdorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-NEYDORF,Нейдорф,Карманово,Карманово,Neydorf,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-TIRA-FRYDRYKHSTAL,Фридрихсталь,,,Frydrykhstal,colony (German),Kherson,Tiraspol,,Odesa Oblast,,Тираспольский уезд (немецкие колонии),
+UA-OD-ANAN-ANANEV,Ананьев,"уездн. г., слободы: Липецкое, Коховка, Жеребково","уездн. г., слободы: Липецкое, Коховка, Жеребково",Ananev,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-AHAFYEVKA,Агафиевка,,,Ahafyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ADAMOVKA,Адамовка,,,Adamovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-AMVROSYEVO,Амвросиево,,,Amvrosyevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ANDREEVKA,Андреевка,,,Andreevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ANTONOVKA,Антоновка,,,Antonovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ARCHEPYTOVKA,Арчепитовка,,,Archepytovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BAYTALY,Байталы,,,Baytaly,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BAKSHA,Бакша,,,Baksha,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BERYOZOVKA,Берёзовка,м.,м.,Beryozovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BOBRYK,Бобрик,1-й и 2-й,1-й и 2-й,Bobryk,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BOHDANOVKA,Богдановка,,,Bohdanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BOHOLYUBOVKA,Боголюбовка,,,Boholyubovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BOKOVO,Боково,,,Bokovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BOLSHAYA-VRADYEVKA,Большая Врадиевка,,,Bolshaya-Vradyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-BONDAREVO,Бондарево,,,Bondarevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VALEHOTSULOVO,Валегоцулово,Долинское,Долинское,Valehotsulovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VASYLEVKA,Васильевка,,,Vasylevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VELYKAYA-KONDRATOVKA,Великая Кондратовка,,,Velykaya-Kondratovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VYKTOROVKA,Викторовка,,,Vyktorovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VLADYMYROVKA,Владимировка,,,Vladymyrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-VOYNYCHEVO,Войничево,,,Voynychevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-HANDRABURY,Гандрабуры,,,Handrabury,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-HVOZDAVKA,Гвоздавка,1-я и 2-я,1-я и 2-я,Hvozdavka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-DEMYDOVO,Демидово,,,Demydovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-DEMYDOVKA,Демидовка,,,Demydovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-DOBRYANKA,Добрянка,,,Dobryanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-DRAHUSHANY,Драгушаны,,,Drahushany,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-DUBOVO,Дубово,,,Dubovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-EKATERYNOVKA,Екатериновка,,,Ekaterynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ZAVODOVKA,Заводовка,,,Zavodovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ZELENOHORSKOE,Зеленогорское,,,Zelenohorskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-YVANOVKA,Ивановка,,,Yvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-YSAEVO,Исаево,,,Ysaevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KAYRY,Каиры,,,Kayry,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KALYNOVKA,Калиновка,,,Kalynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KAMENKA,Каменка,,,Kamenka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KANDYBYNO,Кандыбино,,,Kandybyno,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KARABANOVO,Карабаново,,,Karabanovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KACHUROVKA,Качуровка,,,Kachurovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KOZATSKOE,Козацкое,,,Kozatskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KOKHANOVKA,Кохановка,,,Kokhanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KRASNOPOL,Краснополь,,,Krasnopol,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KRYVOE-OZERO,Кривое Озеро,,,Kryvoe-Ozero,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KRYNYCHKY,Кринички,,,Krynychky,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KRUTYE,Крутые,,,Krutye,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-KURYSOVO,Курисово,,,Kurysovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-LEVADOVKA,Левадовка,,,Levadovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-LYUBASHYOVKA,Любашёвка,,,Lyubashyovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MALAYA-VRADYEVKA,Малая Врадиевка,,,Malaya-Vradyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MALAYA-KONDRATOVKA,Малая Кондратовка,,,Malaya-Kondratovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MALOYAROSLAVETS,Малоярославец,,,Maloyaroslavets,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MARYNOVKA,Мариновка,,,Marynovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MARYANOVKA,Марьяновка,,,Maryanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MYKHAYLOVKA,Михайловка,,,Mykhaylovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-MOSTOVOE,Мостовое,,,Mostovoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NYKOLAEVKA,Николаевка,Николаевка-Новороссийская,Николаевка-Новороссийская,Nykolaevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOANDREEVKA,Новоандреевка,,,Novoandreevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOHEORHYEVKA,Новогеоргиевка,,,Novoheorhyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOHRYHOREVKA,Новогригорьевка,,,Novohryhorevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOYVANOVKA,Новоивановка,,,Novoyvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOPAVLOVKA,Новопавловка,,,Novopavlovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOPETROVSKOE,Новопетровское,,,Novopetrovskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-NOVOTROYTSKOE,Новотроицкое,,,Novotroytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-OKNY,Окны,Красные Окны,Красные Окны,Okny,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-OLSHANKA,Ольшанка,,,Olshanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-OSYPOVKA,Осиповка,,,Osypovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-OSTROVKA,Островка,,,Ostrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-PASYTSELY,Пасицелы,,,Pasytsely,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-PERELETY,Перелеты,,,Perelety,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-PETROVKA,Петровка,,,Petrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-POKROVKA,Покровка,,,Pokrovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-POLYANETSKOE,Полянецкое,,,Polyanetskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-RAUKHOVKA,Рауховка,,,Raukhovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-ROMANOVKA,Романовка,,,Romanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SAVRAN,Саврань,,,Savran,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SVYATOTROYTSKOE,Святотроицкое,,,Svyatotroytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SELYVANOVKA,Селивановка,,,Selyvanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SERHEEVKA,Сергеевка,,,Serheevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SYROTYNKA,Сиротинка,,,Syrotynka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SKOSAREVKA,Скосаревка,,,Skosarevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SOFYEVKA,Софиевка,,,Sofyevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-STAVROVO,Ставрово,,,Stavrovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-STANYSLAVKA,Станиславка,,,Stanyslavka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-STRYUKOVO,Стрюково,,,Stryukovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SUKHANOVKA,Сухановка,,,Sukhanovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-TOCHYLOVO,Точилово,,,Tochylovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-TROYTSKOE,Троицкое,,,Troytskoe,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-FEDOROVKA,Федоровка,,,Fedorovka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-FLORA,Флора,,,Flora,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-TSYBULEVKA,Цыбулевка,,,Tsybulevka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-CHERNOVO,Черново,,,Chernovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SHAYTANKA,Шайтанка,,,Shaytanka,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SHEVCHENKOVO,Шевченково,,,Shevchenkovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SHYRYAEVO,Ширяево,Степановка,Степановка,Shyryaevo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-SHYMKOVO,Шимково,,,Shymkovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-ANAN-YASENOVO,Ясеново,1-е и 2-е,1-е и 2-е,Yasenovo,town / township / village / suburb,Kherson,Ananyiv,,Odesa Oblast,,"Ананьевский уезд (сёла, местечки, слободы)",
+UA-OD-BALT-BALTA,Балта,уездн. г.,уездн. г.,Balta,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-AKULYNOVKA,Акулиновка,,,Akulynovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-ANDRYYASHEVKA,Андрияшевка,,,Andryyashevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BAKSHA,Бакша,,,Baksha,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BANDUROVO,Бандурово,,,Bandurovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BARANOVO,Бараново,,,Baranovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BELYNO,Белино,,,Belyno,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BERYOZOVKA,Берёзовка,,,Beryozovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BYRZULA,Бирзула,Подольск,Подольск,Byrzula,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BOBRYK,Бобрик,,,Bobryk,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BORSUKY,Борсуки,,,Borsuky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BUDEY,Будеи,,,Budey,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-BURYLOVO,Бурилово,,,Burylovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-VELYKAYA-MECHETNYA,Великая Мечетня,,,Velykaya-Mechetnya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-VELYKYY-FONTAN,Великий Фонтан,,,Velykyy-Fontan,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-VOLOVA,Волова,,,Volova,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HEDERYMOVO,Гедеримово,,,Hederymovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HERBYNO,Гербино,,,Herbyno,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HETMANOVKA,Гетмановка,,,Hetmanovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HLUBOCHOK,Глубочок,,,Hlubochok,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HOLMA,Гольма,,,Holma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HONORATA,Гонората,,,Honorata,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HORYACHEVKA,Горячевка,,,Horyachevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HRABOVO,Грабово,,,Hrabovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-HRUSHKA,Грушка,,,Hrushka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-DANYLOVKA,Даниловка,,,Danylovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-DEMYDOVKA,Демидовка,,,Demydovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-DZHUHASTROVO,Джугастрово,,,Dzhuhastrovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-DYBROVKA,Дибровка,,,Dybrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-DUBYNOVO,Дубиново,,,Dubynovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-EVDOKYEVKA,Евдокиевка,,,Evdokyevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-EVTODYYA,Евтодия,,,Evtodyya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-ZAHNYTKOV,Загнитков,,,Zahnytkov,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-ZALESE,Залесье,,,Zalese,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-YVASHKOV,Ивашков,,,Yvashkov,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KAETANOVKA,Каетановка,,,Kaetanovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KAMENNYY-MOST,Каменный Мост,,,Kamennyy-Most,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KAPUSTYANKA,Капустянка,,,Kapustyanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KARMALYUKOVKA,Кармалюковка,,,Karmalyukovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KASPEROVKA,Касперовка,,,Kasperovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KYRYLLOVKA,Кирилловка,,,Kyryllovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KLYMENTOVO,Климентово,,,Klymentovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KODYMA,Кодыма,м.,м.,Kodyma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KOZATSKOE,Козацкое,,,Kozatskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KONTSEBA,Концеба,,,Kontseba,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KORYTNOE,Корытное,,,Korytnoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KOSY,Косы,,,Kosy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KRYNYCHKY,Кринички,,,Krynychky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KRUTYE,Крутые,,,Krutye,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KUZMYN,Кузьмин,,,Kuzmyn,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-LABUSHNOE,Лабушное,,,Labushnoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-LESNYCHOVKA,Лесничовка,,,Lesnychovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-LYPETSKOE,Липецкое,,,Lypetskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-LYUBOMYRKA,Любомирка,,,Lyubomyrka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-MALAYA-MECHETNYA,Малая Мечетня,,,Malaya-Mechetnya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-MALYY-FONTAN,Малый Фонтан,,,Malyy-Fontan,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-MOSHNYAHY,Мошняги,,,Moshnyahy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NEDELKOVO,Неделково,,,Nedelkovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NEMYROVSKOE,Немировское,,,Nemyrovskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NESTOYTA,Нестоита,,,Nestoyta,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NYKOLAEVKA,Николаевка,,,Nykolaevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NOVOPOL,Новополь,,,Novopol,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-OBZHYLOE,Обжилое,,,Obzhyloe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-OLSHANKA,Ольшанка,,,Olshanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-OSYCHKY,Осички,,,Osychky,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PASAT,Пасат,,,Pasat,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PASYTSELY,Пасицелы,,,Pasytsely,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PEREYMA,Перейма,,,Pereyma,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PERELETY,Перелеты,,,Perelety,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PESCHANAYA,Песчаная,м.,м.,Peschanaya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PETROVKA,Петровка,,,Petrovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PYROZHNAYA,Пирожная,,,Pyrozhnaya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PYSAREVKA,Писаревка,,,Pysarevka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PLOSKOE,Плоское,,,Ploskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-POZNANKA,Познанка,1-я и 2-я,1-я и 2-я,Poznanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-POLYANETSKOE,Полянецкое,,,Polyanetskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-PUZHAYKOVO,Пужайково,,,Puzhaykovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-RAKULOVO,Ракулово,,,Rakulovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SAVRAN,Саврань,м.,м.,Savran,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SARAZHYNKA,Саражинка,,,Sarazhynka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SEMENOVKA,Семеновка,,,Semenovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SERBY,Сербы,,,Serby,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SLOBODKA,Слободка,,,Slobodka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SMOLYANKA,Смолянка,,,Smolyanka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-STRYMBA,Стримба,,,Strymba,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SYROVATSKOE,Сыроватское,,,Syrovatskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-TYMKOVO,Тимково,,,Tymkovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-TREDUBY,Тредубы,,,Treduby,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-TROYANSKOE,Троянское,,,Troyanskoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-FEDOROVKA,Федоровка,,,Fedorovka,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-FERNATYYA,Фернатия,,,Fernatyya,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-KHASHCHEVATOE,Хащеватое,,,Khashchevatoe,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-CHERNECHE,Чернече,,,Cherneche,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SHERSHENTSY,Шершенцы,,,Shershentsy,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-SHUMYLOVO,Шумилово,,,Shumylovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-YUZEFPOL,Юзефполь,,,Yuzefpol,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-BALT-YASYNOVO,Ясиново,,,Yasynovo,town / township / village,Podolia,Balta,,Odesa Oblast,,Балтский уезд (сёла и местечки),
+UA-OD-AKKE-AKKERMAN,Аккерман,"уездн. г., посады: Турлаки, Папушой, Шабо","уездн. г., посады: Турлаки, Папушой, Шабо",Akkerman,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ABAKLYDZHABA,Абаклыджаба,,,Abaklydzhaba,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ALEKSANDROVKA,Александровка,,,Aleksandrovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ALEKSEEVKA,Алексеевка,,,Alekseevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ALKALYYA,Алкалия,Широкое,Широкое,Alkalyya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ANDREEVKA,Андреевка,,,Andreevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ANNOVKA,Анновка,,,Annovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BAZARYANKA,Базарьянка,,,Bazaryanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BAYRAMCHA,Байрамча,Николаевка-Новороссийская,Николаевка-Новороссийская,Bayramcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BALABANKA,Балабанка,,,Balabanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BELENKOE,Беленькое,,,Belenkoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BEZYMYANKA,Безымянка,,,Bezymyanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BORYSOVKA,Борисовка,,,Borysovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BRYTOVKA,Бритовка,,,Brytovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BUDAKY,Будаки,Приморское,Приморское,Budaky,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VASYLEVKA,Васильевка,,,Vasylevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VELYKOMARYANOVKA,Великомарьяновка,,,Velykomaryanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VESYOLAYA-BALKA,Весёлая Балка,,,Vesyolaya-Balka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VYSHNYOVOE,Вишнёвое,,,Vyshnyovoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VOZNESENKA,Вознесенка,1-я и 2-я,1-я и 2-я,Voznesenka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-VYPASNOE,Выпасное,Турлаки,Турлаки,Vypasnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-DYVYZYYA,Дивизия,,,Dyvyzyya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-DMYTROVKA,Дмитровка,,,Dmytrovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-DOLYNOVKA,Долиновка,,,Dolynovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ZHYOLTYY-YAR,Жёлтый Яр,,,Zhyoltyy-Yar,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ZABARY,Забары,,,Zabary,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ZARYA,Заря,Камчик,Камчик,Zarya,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-YVANOVKA,Ивановка,,,Yvanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KAZATSKOE,Казацкое,,,Kazatskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KAYRY,Каиры,,,Kayry,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KARNALEEVKA,Карналеевка,,,Karnaleevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KEBABCHA,Кебабча,,,Kebabcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KOZATSKOE,Козацкое,,,Kozatskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KORKMAZY,Коркмазы,,,Korkmazy,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KRASNAYA-KOSA,Красная Коса,,,Krasnaya-Kosa,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KRUTOYAROVKA,Крутояровка,,,Krutoyarovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KULEVCHA,Кулевча,,,Kulevcha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KURORTNOE,Курортное,,,Kurortnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-LEBEDEVKA,Лебедевка,,,Lebedevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-LYMAN,Лиман,Золокары,Золокары,Lyman,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MALOYAROSLAVETS,Малоярославец,,,Maloyaroslavets,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MARAZLYEVKA,Маразлиевка,,,Marazlyevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MARYANOVKA,Марьяновка,,,Maryanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MYKHAYLOVKA,Михайловка,,,Mykhaylovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MOLOHA,Молога,,,Moloha,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-MONASHY,Монаши,,,Monashy,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-NADRECHNOE,Надречное,,,Nadrechnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-NYKOLAEVKA,Николаевка,,,Nykolaevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-NOVOSELOVKA,Новоселовка,,,Novoselovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-PLAKHTEEVKA,Плахтеевка,,,Plakhteevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-PODHORNOE,Подгорное,,,Podhornoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-POPAZDRA,Попаздра,,,Popazdra,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-PRYMORSKOE,Приморское,Будаки,Будаки,Prymorskoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-PRYAMOBALKA,Прямобалка,,,Pryamobalka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-ROYLYANKA,Ройлянка,,,Roylyanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-RUSSKAYA-YVANOVKA,Русская Ивановка,,,Russkaya-Yvanovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SADOVOE,Садовое,,,Sadovoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SALHANY,Салганы,,,Salhany,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SEMYONOVKA,Семёновка,,,Semyonovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SERHEEVKA,Сергеевка,,,Serheevka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-STAROKAZACHE,Староказачье,,,Starokazache,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-STRUMOK,Струмок,,,Strumok,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SUKHOLUZHE,Сухолужье,,,Sukholuzhe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-TATARBUNARY,Татарбунары,м.,м.,Tatarbunary,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-TRAPOVKA,Траповка,,,Trapovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-TUZLY,Тузлы,,,Tuzly,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-UDOBNOE,Удобное,,,Udobnoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-FARAONOVKA,Фараоновка,,,Faraonovka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-KHANKYSHLO,Ханкишло,,,Khankyshlo,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-TSARYCHANKA,Царичанка,,,Tsarychanka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SHABO,Шабо,колония и посад,колония и посад,Shabo,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-SHYROKOE,Широкое,Алкалия,Алкалия,Shyrokoe,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-YAROSLAVKA,Ярославка,,,Yaroslavka,town / posad / township / village,Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (сёла и посады),
+UA-OD-AKKE-BURHUDZHY,Бургуджи,Виноградовка,Виноградовка,Burhudzhy,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-HLAVAN,Главан,,,Hlavan,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-HOLYTSA,Голица,,,Holytsa,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-DELZHYLER,Дельжилер,Дмитровка,Дмитровка,Delzhyler,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-DEVLET-AHACH,Девлет-Агач,Делень,Делень,Devlet-Ahach,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-EVHENOVKA,Евгеновка,,,Evhenovka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-ZADUNAEVKA,Задунаевка,,,Zadunaevka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-YVANOVO-BOLHARSKOE,Иваново-Болгарское,,,Yvanovo-Bolharskoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-KAMCHYK,Камчик,Заря,Заря,Kamchyk,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-KULEVCHA-2,Кулевча,,,Kulevcha,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-NOVO-YVANOVKA,Ново-Ивановка,,,Novo-Yvanovka,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-OSTROVNOE,Островное,,,Ostrovnoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-PERSHOTRAVNEVOE,Першотравневое,Гасан-Аспага,Гасан-Аспага,Pershotravnevoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-ROVNOE,Ровное,Купоран,Купоран,Rovnoe,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-SELYOHLO,Селиогло,Холмское,Холмское,Selyohlo,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-TVARDYTSA,Твардица,,,Tvardytsa,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-TROPOKLO,Тропокло,,,Tropoklo,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-FANTANA-DZYNYLOR,Фантана-Дзинилор,Криничное,Криничное,Fantana-Dzynylor,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-CHUMLEKYOY,Чумлекиой,Виноградовка,Виноградовка,Chumlekyoy,colony (Bulgarian / Gagauz),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (болгарские и гагаузские колонии),
+UA-OD-AKKE-ALT-POSTAL,Альт-Посталь,Малоярославец 2-й,Малоярославец 2-й,Alt-Postal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-ALT-ELFT,Альт-Эльфт,Садовое,Садовое,Alt-Elft,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-ARTSYZ,Арциз,Альт-Арциз,Альт-Арциз,Artsyz,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-BEREZYNA,Березина,Березино,Березино,Berezyna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-BORODYNO,Бородино,,,Borodyno,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-BRYENNA,Бриенна,,,Bryenna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-VYTTENBERH,Виттенберг,Малоярославец 1-й,Малоярославец 1-й,Vyttenberh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-HNADENTAL,Гнаденталь,Долиновка,Долиновка,Hnadental,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-HOFNUNHSFELD,Гофнунгсфельд,Надеждовка,Надеждовка,Hofnunhsfeld,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-DENEVYTS,Деневиц,Прямобалка,Прямобалка,Denevyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-KATSBAKH,Кацбах,Лужанка,Лужанка,Katsbakh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-KLYASTYTS,Клястиц,Весёлая Долина,Весёлая Долина,Klyastyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-KRASNA,Красна,Красное,Красное,Krasna,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-KULM,Кульм,Подгорное,Подгорное,Kulm,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-LEYPTSYH,Лейпциг,Серпневое,Серпневое,Leyptsyh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-LYKHTENTAL,Лихтенталь,Светлодолинское,Светлодолинское,Lykhtental,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-MALOYAROSLAVETS-2,Малоярославец,1-й и 2-й,1-й и 2-й,Maloyaroslavets,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-NEY-ARTSYZ,Ней-Арциз,Вишняки,Вишняки,Ney-Artsyz,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-NEY-POSTAL,Ней-Посталь,Долиновка,Долиновка,Ney-Postal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-NEY-ELFT,Ней-Эльфт,Новосёловка,Новосёловка,Ney-Elft,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-PARYZH,Париж,Весёлый Кут,Весёлый Кут,Paryzh,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-PLOTSK,Плоцк,,,Plotsk,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-SARATA,Сарата,,,Sarata,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-TARUTYNO,Тарутино,,,Tarutyno,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-TEPLYTS,Теплиц,Теплица,Теплица,Teplyts,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-FERE-SHAMPENUAZ-1-Y,Фере-Шампенуаз 1-й,,,Fere-Shampenuaz-1-Y,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-FERE-SHAMPENUAZ-2-Y,Фере-Шампенуаз 2-й,,,Fere-Shampenuaz-2-Y,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-FRYDENSTAL,Фриденсталь,Мирнополье,Мирнополье,Frydenstal,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-AKKE-SHABO-2,Шабо,швейцарско-немецкая,швейцарско-немецкая,Shabo,colony (German / Swiss),Bessarabia,Akkerman,,Odesa Oblast,,Аккерманский уезд (немецкие колонии),
+UA-OD-IZMA-YZMAYL,Измаил,уездн. г.,уездн. г.,Yzmayl,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-KYLYYA,Килия,"г., сл. Омарбия","г., сл. Омарбия",Kylyya,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-RENY,Рени,г.,г.,Reny,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-VYLKOVO,Вилково,посад,посад,Vylkovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-BROSKA,Броска,,,Broska,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-DOLYNSKOE,Долинское,Анадоль,Анадоль,Dolynskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-DRAKULYA,Дракуля,Трудовое,Трудовое,Drakulya,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-ZHEBRYYANY,Жебрияны,Приморское,Приморское,Zhebryyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-KAMYSHOVKA,Камышовка,,,Kamyshovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-KYSLYTSA,Кислица,,,Kyslytsa,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-LARZHANKA,Ларжанка,,,Larzhanka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-LESKY,Лески,,,Lesky,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-LYMANSKOE,Лиманское,Фрикацей,Фрикацей,Lymanskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-MATROSKA,Матроска,,,Matroska,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-MYRNOE,Мирное,,,Myrnoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-MURAVLYOVKA,Муравлёвка,,,Muravlyovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-NEKRASOVKA,Некрасовка,Новая и Старая,Новая и Старая,Nekrasovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-NOVOSELSKOE,Новосельское,Сатуново,Сатуново,Novoselskoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-OZYORNOE,Озёрное,Бабель,Бабель,Ozyornoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-ORLOVKA,Орловка,Картал,Картал,Orlovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-PERSHOTRAVNEVOE,Першотравневое,Гасан-Аспага,Гасан-Аспага,Pershotravnevoe,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-PLAVNY,Плавни,Барта,Барта,Plavny,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-SAFYANY,Сафьяны,,,Safyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-STARYE-TROYANY,Старые Трояны,,,Starye-Troyany,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-SUVOROVO,Суворово,Шикирли-Китай,Шикирли-Китай,Suvorovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-UTKONOSOVKA,Утконосовка,Эрдек-Бурну,Эрдек-Бурну,Utkonosovka,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-SHEVCHENKOVO,Шевченково,Карамахмет,Карамахмет,Shevchenkovo,town / posad / village,Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (города, посады и сёла)",
+UA-OD-IZMA-BOLHRAD,Болград,центр колоний,центр колоний,Bolhrad,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-AVDARMA,Авдарма,,,Avdarma,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-BANOVKA,Бановка,,,Banovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-BOLBOKA,Болбока,Котловина,Котловина,Bolboka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-VAYSAL,Вайсал,Васильевка,Васильевка,Vaysal,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-VLADYCHEN,Владычень,Импуцита,Импуцита,Vladychen,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-HAVANOASA,Гаваноаса,,,Havanoasa,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-HOLYTSA,Голица,,,Holytsa,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-DMYTROVKA,Дмитровка,,,Dmytrovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-ERDEK-BURNU,Ердек-Бурну,Утконосовка,Утконосовка,Erdek-Burnu,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-YSERLYYA,Исерлия,Вольное,Вольное,Yserlyya,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KALCHEVA,Калчева,,,Kalcheva,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KARAKURT,Каракурт,Жовтневое — албанская колония,Жовтневое — албанская колония,Karakurt,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KYRNYCHKY,Кирнички,,,Kyrnychky,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KONHAZ,Конгаз,,,Konhaz,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KRYNYCHNOE,Криничное,Чишма-Варуита,Чишма-Варуита,Krynychnoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KUBEY,Кубей,Червоноармейское,Червоноармейское,Kubey,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-KURCHYY,Курчий,Виноградовка,Виноградовка,Kurchyy,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-NAHORNOE,Нагорное,Карагач,Карагач,Nahornoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-NOVAYA-YVANOVKA,Новая Ивановка,,,Novaya-Yvanovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-NOVYE-TROYANY,Новые Трояны,,,Novye-Troyany,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-OHORODNOE,Огородное,Чийшия,Чийшия,Ohorodnoe,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-OREKHOVKA,Ореховка,Пандаклия,Пандаклия,Orekhovka,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-TABAKY,Табаки,,,Tabaky,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-TASHBUNAR,Ташбунар,Каменка,Каменка,Tashbunar,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-OD-IZMA-SHYKYRLY-KYTAY,Шикирли-Китай,Суворово,Суворово,Shykyrly-Kytay,colony (Bulgarian / Gagauz / Albanian),Bessarabia,Izmail,,Odesa Oblast,,"Измаильский уезд (болгарские, гагаузские и албанская колонии)",
+UA-R8085-6-2-ALEKSANDROVKA,Александровка,,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-ANDREEVKA,Андреевка,,Андреевка / д. Андреевка,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-ANETOVKA,Анетовка,Анетівка,Анетовка / д. Анетовка / дер. Анетовка / Анетова,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://baza.vgd.ru/3/52449/ https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Кантакузенская волость
+UA-R8085-6-2-BEREZOVKA,Березовка,,,,locality,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-BOGDANOVKA,Богдановка,Богданівка,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-BONDARENKO,Бондаренко,,,,village,,,,,,"Р-8085/6/2, кадр 35, л. 32 об. «д. Бондаренко» у графі місця смерті; чотири повтори. Ідентифікація поселення відкрита. Можливий історичний відповідник — хутір Бондаренка Братської волості. Потрібна звірка.",
+UA-R8085-6-2-VASVODSKOE,Васводское (?),,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-VLADIMIROVKA,Владимировка,,д. Владимировка / дер. Владимировка,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://forum.vgd.ru/post/2661/28449/p3236959.htm https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-VOZNESENSK,Вознесенск,,,,locality,,Voznesensk,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-GANINKA,Ганинка (?),,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-GRIGOREVKA,Григорьевка,,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-DMITRIEVKA,Дмитриевка,Дмитрівка,Димитровка / Дмитриевка,,village,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://forum.vgd.ru/post/2661/28449/p3236959.htm https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-DRUZHELYUBOVKA,Дружелюбовка,Дружелюбівка,,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://forum.vgd.ru/post/2661/28449/p3236959.htm https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-ZELENYYDUBINOK,Зеленый Дубинок (?),,,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://www.sv.od.ua/history/ananiewuzd.php https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-KAPITANKA,Капитанка,Капітанка,Капитанка / д. Капитанка,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://forum.vgd.ru/post/2661/28449/p3236959.htm https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-KATERINOVKA,Катериновка,Катеринівка,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-KEMPERA,Кемпера (?),,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-MANGEYMOVKA,Мангеймовка,,,,locality,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-MARYANOVKA,Марьяновка,,,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://www.sv.od.ua/history/ananiewuzd.php https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-MIKHAYLOVKA,Михайловка,Любомихайлівка,Михайловка / к. Михайловка / с. Михайловка,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,"Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34 Варіант Любомихайлівка стосується пізнішої групи, кадри 56, 58, 61, 64.",Новокрасненская волость
+UA-R8085-6-2-NIKOLAEVKA,Николаевка,,Николаевка / м. Николаевка,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-NOVAYA-SLOBODKA,Новая-Слободка,Нова Слобідка,Новослободка,,village,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://forum.vgd.ru/post/2661/28449/p3236959.htm https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-2-NOVO-VLADIMIROVKA,Ново-Владимировка,Нововолодимирівка,,,village,,Voznesensk,,,,https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Еланецкая волость
+UA-R8085-6-2-NOVO-IVANOVKA,Ново-Ивановка,Новоіванівка,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-NOVO-KRASNOE,Ново-Красное,Новокрасне,Ново-Красное / Новокрасное,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-NOVO-PAVLOVKA,Ново-Павловка,,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-NOVOSELOVKA,Новоселовка,,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-RADEKOVA,Радекова (?),,,,locality,,,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-RASHTADT,Раштадт,Поріччя,"с. Раштадт / с. Раштадт, Возн. уезд. / с. Раштадт, Вознес. уезд. / с. Раштадт, Вознесен. уезд.",,village,,Voznesensk,,,,https://old.archives.gov.ua/Publicat/reestr_nikolaev.pdf#page=799,Раштадтская волость
+UA-R8085-6-2-RYBALKA,Рыбалка,Рибалка,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-SEKRETARKA,Секретарка,,,,locality,,Odesa,,,,Історична назва за справою Р-8085/6/2. Сучасна географічна прив’язка потребує перевірки.,
+UA-R8085-6-2-SERBULOVKA,Сербуловка,Великосербулівка,Сербуловка / м. Сербуловка / с. Сербуловка,,village,,Voznesensk,,Mykolaiv Oblast,,Еланецька волость. Повіт за адміністративним поділом 1920 р. https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43 https://decentralization.gov.ua/newgromada/4274/composition,Еланецкая волость
+UA-R8085-6-2-SOLONNOE,Солонное,Велика Солона,м. Солонное / с. Солонное,,village,,Voznesensk,,Mykolaiv Oblast,,Еланецька волость. Повіт за адміністративним поділом 1920 р. https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43 https://decentralization.gov.ua/newgromada/4274/composition,Еланецкая волость
+UA-R8085-6-2-TIMOFEEVKA,Тимофеевка,Тимофіївка,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,Прив’язка за групою сусідніх поселень. https://dspace.chmnu.edu.ua/jspui/bitstream/123456789/966/1/%D0%9C%D0%A7-2016.pdf#page=34,Новокрасненская волость
+UA-R8085-6-2-ULYANOVKA,Ульяновка,,,,locality,Odesa,Voznesensk,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://www.sv.od.ua/history/ananiewuzd.php https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Вторая Николаевская волость
+UA-R8085-6-3-LIUBOPOL,Любополь,,,,village,,Odesa,,,,Антоно-Кодинцевская волость за актами справи Р-8085/6/3.,
+UA-R8085-6-3-ANATOLYEVKA,Анатольевка,Анатолівка,,,village,,Odesa,,Mykolaiv Oblast,,Анатоліївська волость. Повіт за адміністративним поділом 1920 р. https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43 https://decentralization.gov.ua/newgromada/4278,Анатольевская волость
+UA-R8085-6-3-OCHAKIV,Очаков,Очаків,,,city,,Odesa,,Mykolaiv Oblast,,https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,
+UA-R8085-6-3-SULZ,Зульц,Зульц,,,colony,,Odesa,,Mykolaiv Oblast,,https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Зульцкая волость
+UA-R8085-6-3-ROKOVO,Роково?,,,,village,Odesa,Odesa,,,,Попередня прив’язка за сусідніми згадками та історичним довідником. https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43 https://history.org.ua/LiberUA/Odesika13_2012/Odesika13_2012.pdf#page=43,Антоно-Кодинцевская волость
+UA-R8085-6-4-ALEKSANDROVKA,Александровка,,,,locality,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-BELOUSSKIE-MOGILY,Белоусские Могилы (?),,Белоусские Могилы,,locality,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-GRIGORIOPOL,Григориополь,,,,locality,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-GURTOP,хутор [Гуртоп?],,Гуртоп (?),,locality,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-DELAKEU,Делакеу,,,,locality,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-DUBOSSARY,Дубассар,,Дубоссары,,locality,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-KANAY,хут. [Канай?],,Канай (?),,locality,,,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-KOROTNOE,Коротное,Коротне,,,village,,Tiraspol,,Молдова,,https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Коротнянская волость
+UA-R8085-6-4-MALAESHTY,Малаешты,Малаєшти,,,village,,Tiraspol,,Молдова,,https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Малаештская волость
+UA-R8085-6-4-MARYANOVKA,Марьяновка,,,,locality,,,,,,"Р-8085/6/4, кадр 46, л. 44. У графі місця смерті «с. Марьяновка», без повіту. Імовірна прив’язка до Тираспольського повіту за сусідніми актами потребує звірки.",
+UA-R8085-6-4-NEZAVERTAYLOVKA,Незавертайловка,Незавертайлівка,,,village,,Tiraspol,,Молдова,,https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Коротнянская волость
+UA-R8085-6-4-NOVOGRIGORYEVKA,Новогригорьевка,,,,locality,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-RAKOVO,Раково,,,,locality,,Voznesensk,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-SLAVYANO-SERBKA,Славяно-Сербка,Слов’яносербка,,,village,Odesa,Tiraspol,,Молдова,,Прив’язка за групою сусідніх поселень. https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Малаештская волость
+UA-R8085-6-4-TASHLYK,Ташлык,,,,locality,,Tiraspol,,,,Згадка у справі Р-8085/6/4. Прив’язка потребує перевірки.,
+UA-R8085-6-4-TERNOVKA,Терновка,Тернівка,,,village,,Tiraspol,,Молдова,,https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Парканская волость
+UA-R8085-6-4-TROITSKOE,Троицкое,с. Троїцьке,,,village,Odesa,Voznesensk,,Mykolaiv Oblast,,"Р-8085/6/1, л. 1–1 об., і Р-8085/6/4, л. 99 об.–100 об. Вознесенський повіт. https://voznesensk.mk.gov.ua/ua/cultivation/1337251062/pamyatniki/troizke/",
+UA-R8085-6-3-GOYUKSTAL,Гоюксталь?,,,,village,,,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-3-LANDAU-VOLOST,Ландауская волость,Ландауська волость,,,volost,,Odesa,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-3-KURYSOVO-POKROV-VOLOST,Курисово-Покровская волость,Курисово-Покровська волость,,,volost,,Odesa,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-3-ANTONO-KODYNTSEVO-VOLOST,Антоно-Кодинцевская волость,Антоно-Кодинцевська волость,,,volost,,Odesa,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-TIRASPOL,Тирасполь,Тирасполь,,,city,Odesa,Tiraspol,,Молдова,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-TIRASPOL-UYEZD,Тираспольский уезд,Тираспольський повіт,,,uyezd,Odesa,Tiraspol,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-SARABUZ,Сарабуз?,,,,село,,Odesa,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-TASHLYK,Ташлык?,,,,locality,,,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-SLOBODZEYA,Слободзея,Слободзея,,,locality,,Tiraspol,,Молдова,,https://archive.od.gov.ua/wp-content/old-files/PUBLIC/books/2011_medicina_odeshini.pdf#page=130,Слободзейская волость
+UA-R8085-6-7-KRUHLINO,Круглино?,,,,село,,,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-HLINNOY,Глинной?,,,,хутір,,,,,,Назва за актами справи. Прив’язка потребує перевірки.,
+UA-R8085-6-7-KOBELYAKI,Кобеляки,Кобеляки,,,city,Poltava,Kobeliaky,,Poltava Oblast,,https://old.archives.gov.ua/Publicat/Guidebooks/Poltava-reestr.pdf#page=53,
+UA-R8085-6-2-MIKHAYLOVKA-YELANETS,Михайловка,Михайлівка,Михайловка / к. Михайловка / с. Михайловка,,village,,Voznesensk,,Mykolaiv Oblast,,"Кадри 4–22, поруч із Сербулівкою та Солоним. https://old.archives.gov.ua/Publicat/reestr_nikolaev.pdf#page=799",Еланецкая волость

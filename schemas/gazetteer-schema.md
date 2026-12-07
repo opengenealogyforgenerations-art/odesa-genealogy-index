@@ -18,8 +18,9 @@ Master list of villages, townships (*містечка*), suburbs (*слобод�
 - `name_uk`: Modern Ukrainian official name.
 - `name_alt`: Alternative, colonist (German/Bulgarian/Albanian), or intermediate names.
 - `name_en`: Latin transliteration.
-- `settlement_type`: `village`, `township`, `colony`, `suburb`, `hamlet`, `volost`.
-- `governorate_ri`, `district_ri`: Imperial administrative affiliation.
+- `settlement_type`: Use a locality type such as `village`, `township`, `city`, `colony`, `suburb`, or `hamlet`. Use `locality` when the type is unresolved. Use `volost` or `uyezd` for administrative units cited without a locality.
+- `governorate_ri`, `district_ri`: Historical governorate and uyezd. For civil registration linkage in 1920, use the historical jurisdiction applicable to the source date.
+- `volost_historical`: Historical volost when independently identified for a locality.
 - `district_ussr`, `renamed_ussr`, `modern_region`: Soviet and modern administrative fields.
 
 ## 3. `data/gazetteer/parishes.csv`
@@ -45,7 +46,8 @@ Cross-reference tables linking `place_id` from `settlements.csv` to archival rep
 - `source_id`: Archival file identifier (`UA-DAOO-R8085-0006-0001`).
 - `record_type`: `death`, `birth`, `marriage`, `metric`, `confession_list`.
 - `year`: Year(s) covered.
-- `as_written`: Exact verbatim spelling in the source document.
+- `as_written`: Locality or administrative-unit spelling in the source. Keep street-level details in the case transcription. When an address is grouped under a city, use the city as the mention label.
+- `uncertain_name`: Optional uncertain locality or administrative name for the separate readings table. Address and folio uncertainty stays with the relevant address or citation.
 - `frames`, `leaves`, `records_count`: Source citation metrics.
 - `repo_link`: Absolute GitHub URL to the transcription in its archival repository.
 - `verification_status`: `verified` for confirmed matches or `needs_review` for provisional matches.
